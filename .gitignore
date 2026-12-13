@@ -1,0 +1,5 @@
+.DS_Store
+
+# DocFX build artifacts not needed by the site
+docs/**/*.map
+docs/**/manifest.json

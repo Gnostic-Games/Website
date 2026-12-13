@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Operation | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Operation | Runeline API ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Assembler.VM.Core.Operation">
+
+
+
+  <h1 id="Assembler_VM_Core_Operation" data-uid="Assembler.VM.Core.Operation" class="text-break">
+    <span dir="auto">Class Operation</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Assembler</span>.<span class="xref">VM</span>.<a class="xref" href="Assembler.VM.Core.html">Core</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Assembler.VM.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class Operation</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">Operation</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Assembler_VM_Core_Operation__ctor_" data-uid="Assembler.VM.Core.Operation.#ctor*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_Operation__ctor_System_String_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__" data-uid="Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM})">
+    <span dir="auto">Operation(string, int, Arguments, VM, Action&lt;Arguments, VM&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Operation(string opcode, int executionTime, Operation.Arguments arguments, VM vm, Action&lt;Operation.Arguments, VM&gt; onExecution)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>opcode</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>executionTime</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>arguments</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+    <dt><code>onExecution</code> <span class="xref">Action</span>&lt;<a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a>, <a class="xref" href="Assembler.VM.Core.VM.html">VM</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_Operation__ctor_" data-uid="Assembler.VM.Core.Operation.#ctor*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_Operation__ctor_System_String_System_Int32_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__" data-uid="Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM})">
+    <span dir="auto">Operation(string, int, int, Arguments, VM, Action&lt;Arguments, VM&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Operation(string opcode, int executionTime, int powerUsage, Operation.Arguments arguments, VM vm, Action&lt;Operation.Arguments, VM&gt; onExecution)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>opcode</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>executionTime</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>powerUsage</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>arguments</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+    <dt><code>onExecution</code> <span class="xref">Action</span>&lt;<a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a>, <a class="xref" href="Assembler.VM.Core.VM.html">VM</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Assembler_VM_Core_Operation_arguments" data-uid="Assembler.VM.Core.Operation.arguments">
+    <span dir="auto">arguments</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Operation.Arguments arguments</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_Operation_execute" data-uid="Assembler.VM.Core.Operation.execute">
+    <span dir="auto">execute</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Action&lt;Operation.Arguments, VM&gt; execute</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Action</span>&lt;<a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a>, <a class="xref" href="Assembler.VM.Core.VM.html">VM</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_Operation_executionTime" data-uid="Assembler.VM.Core.Operation.executionTime">
+    <span dir="auto">executionTime</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int executionTime</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_Operation_opcode" data-uid="Assembler.VM.Core.Operation.opcode">
+    <span dir="auto">opcode</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string opcode</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_Operation_powerUsage" data-uid="Assembler.VM.Core.Operation.powerUsage">
+    <span dir="auto">powerUsage</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int powerUsage</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_Operation_vm" data-uid="Assembler.VM.Core.Operation.vm">
+    <span dir="auto">vm</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VM vm</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Assembler_VM_Core_Operation_Execute_" data-uid="Assembler.VM.Core.Operation.Execute*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_Operation_Execute" data-uid="Assembler.VM.Core.Operation.Execute">
+    <span dir="auto">Execute()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Execute()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_Operation_Execute_" data-uid="Assembler.VM.Core.Operation.Execute*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_Operation_Execute_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.VM.Core.Operation.Execute(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Execute(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Runs this operation against arguments and a machine which are not its own. Used to run
+a module's own implementation of an operation from the machine's copy of it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Execute(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

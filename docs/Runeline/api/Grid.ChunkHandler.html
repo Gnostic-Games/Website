@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ChunkHandler | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ChunkHandler | Runeline API ">
+      
+      <meta name="description" content="This class handles chunk creation and rendering. To use, put on a GameObject that also has a grid component. Then, any other GameObject that has a ChunkLoader script on it will have chunks rendered and generated around them.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Grid.ChunkHandler">
+
+
+
+  <h1 id="Grid_ChunkHandler" data-uid="Grid.ChunkHandler" class="text-break">
+    <span dir="auto">Class ChunkHandler</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Grid.html">Grid</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Root.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>This class handles chunk creation and rendering. To use,
+put on a GameObject that also has a grid component. Then, any
+other GameObject that has a ChunkLoader script on it will have
+chunks rendered and generated around them.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class ChunkHandler : MonoBehaviour</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">Object</span></div>
+      <div><span class="xref">Component</span></div>
+      <div><span class="xref">Behaviour</span></div>
+      <div><span class="xref">MonoBehaviour</span></div>
+      <div><span class="xref">ChunkHandler</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Grid_ChunkHandler_chunkSize" data-uid="Grid.ChunkHandler.chunkSize">
+    <span dir="auto">chunkSize</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int chunkSize = 32</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_ChunkHandler_instance" data-uid="Grid.ChunkHandler.instance">
+    <span dir="auto">instance</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ChunkHandler instance</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.ChunkHandler.html">ChunkHandler</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Grid_ChunkHandler_ApplyQueued_" data-uid="Grid.ChunkHandler.ApplyQueued*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_ApplyQueued_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.ApplyQueued(Grid.Placing.Position)">
+    <span dir="auto">ApplyQueued(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Applies the tile overrides, then places the placeables, queued on a chunk which has just
+been generated, without drawing either.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ApplyQueued(Position chunkPos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chunkPos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_BlockedByController_" data-uid="Grid.ChunkHandler.BlockedByController*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_BlockedByController_Grid_Placing_Position_Grid_Placing_Orientation_Grid_Placing_IPlaceable_" data-uid="Grid.ChunkHandler.BlockedByController(Grid.Placing.Position,Grid.Placing.Orientation,Grid.Placing.IPlaceable)">
+    <span dir="auto">BlockedByController(Position, Orientation, IPlaceable)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool BlockedByController(Position pos, Orientation facing, IPlaceable obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>facing</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+    <dt><code>obj</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_BurnBuilding_" data-uid="Grid.ChunkHandler.BurnBuilding*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_BurnBuilding_Grid_Placing_IPlaceable_System_Single_System_Single_System_Int32_" data-uid="Grid.ChunkHandler.BurnBuilding(Grid.Placing.IPlaceable,System.Single,System.Single,System.Int32)">
+    <span dir="auto">BurnBuilding(IPlaceable, float, float, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets building alight, if it can burn at all. Burning an already burning building
+replaces its remaining burn time and damage.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void BurnBuilding(IPlaceable building, float damagePerSecond, float burnDuration, int spreadCounter = 3)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>building</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+    <dt><code>damagePerSecond</code> <span class="xref">float</span></dt>
+    <dd></dd>
+    <dt><code>burnDuration</code> <span class="xref">float</span></dt>
+    <dd></dd>
+    <dt><code>spreadCounter</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_CanPlace_" data-uid="Grid.ChunkHandler.CanPlace*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_CanPlace_Grid_Placing_Position_Grid_Placing_Orientation_Grid_Placing_IPlaceable_" data-uid="Grid.ChunkHandler.CanPlace(Grid.Placing.Position,Grid.Placing.Orientation,Grid.Placing.IPlaceable)">
+    <span dir="auto">CanPlace(Position, Orientation, IPlaceable)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanPlace(Position pos, Orientation facing, IPlaceable obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>facing</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+    <dt><code>obj</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_CanPlaceOnTile_" data-uid="Grid.ChunkHandler.CanPlaceOnTile*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_CanPlaceOnTile_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.CanPlaceOnTile(Grid.Placing.Position)">
+    <span dir="auto">CanPlaceOnTile(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanPlaceOnTile(Position at)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_ChunkPosFromTilePos_" data-uid="Grid.ChunkHandler.ChunkPosFromTilePos*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_ChunkPosFromTilePos_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.ChunkPosFromTilePos(Grid.Placing.Position)">
+    <span dir="auto">ChunkPosFromTilePos(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Position ChunkPosFromTilePos(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_DeserializeQueuedPlaceables_" data-uid="Grid.ChunkHandler.DeserializeQueuedPlaceables*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_DeserializeQueuedPlaceables_Newtonsoft_Json_Linq_JArray_" data-uid="Grid.ChunkHandler.DeserializeQueuedPlaceables(Newtonsoft.Json.Linq.JArray)">
+    <span dir="auto">DeserializeQueuedPlaceables(JArray)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DeserializeQueuedPlaceables(JArray serialized)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>serialized</code> <span class="xref">JArray</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_DeserializeQueuedTileOverrides_" data-uid="Grid.ChunkHandler.DeserializeQueuedTileOverrides*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_DeserializeQueuedTileOverrides_Newtonsoft_Json_Linq_JArray_" data-uid="Grid.ChunkHandler.DeserializeQueuedTileOverrides(Newtonsoft.Json.Linq.JArray)">
+    <span dir="auto">DeserializeQueuedTileOverrides(JArray)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DeserializeQueuedTileOverrides(JArray serialized)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>serialized</code> <span class="xref">JArray</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetChunkAt_" data-uid="Grid.ChunkHandler.GetChunkAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetChunkAt_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.GetChunkAt(Grid.Placing.Position)">
+    <span dir="auto">GetChunkAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Chunk? GetChunkAt(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Chunk.html">Chunk</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetChunkPoolManager_" data-uid="Grid.ChunkHandler.GetChunkPoolManager*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetChunkPoolManager" data-uid="Grid.ChunkHandler.GetChunkPoolManager">
+    <span dir="auto">GetChunkPoolManager()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ChunkPoolManager GetChunkPoolManager()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.ChunkPoolManager.html">ChunkPoolManager</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetChunks_" data-uid="Grid.ChunkHandler.GetChunks*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetChunks" data-uid="Grid.ChunkHandler.GetChunks">
+    <span dir="auto">GetChunks()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;Position, Chunk&gt; GetChunks()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>, <a class="xref" href="Grid.Chunk.html">Chunk</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetGarnishAt_" data-uid="Grid.ChunkHandler.GetGarnishAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetGarnishAt_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.GetGarnishAt(Grid.Placing.Position)">
+    <span dir="auto">GetGarnishAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IPlaceable? GetGarnishAt(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetGroundTileFromID_" data-uid="Grid.ChunkHandler.GetGroundTileFromID*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetGroundTileFromID_System_Int32_" data-uid="Grid.ChunkHandler.GetGroundTileFromID(System.Int32)">
+    <span dir="auto">GetGroundTileFromID(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TileBase? GetGroundTileFromID(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">TileBase</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetOverhangAt_" data-uid="Grid.ChunkHandler.GetOverhangAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetOverhangAt_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.GetOverhangAt(Grid.Placing.Position)">
+    <span dir="auto">GetOverhangAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IPlaceable? GetOverhangAt(Position position)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>position</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetPlaceableAt_" data-uid="Grid.ChunkHandler.GetPlaceableAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetPlaceableAt_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.GetPlaceableAt(Grid.Placing.Position)">
+    <span dir="auto">GetPlaceableAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IPlaceable? GetPlaceableAt(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetPlaceableTileFromID_" data-uid="Grid.ChunkHandler.GetPlaceableTileFromID*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetPlaceableTileFromID_System_Int32_" data-uid="Grid.ChunkHandler.GetPlaceableTileFromID(System.Int32)">
+    <span dir="auto">GetPlaceableTileFromID(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TileBase? GetPlaceableTileFromID(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">TileBase</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetTileAt_" data-uid="Grid.ChunkHandler.GetTileAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetTileAt_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.GetTileAt(Grid.Placing.Position)">
+    <span dir="auto">GetTileAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetTileAt(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetTileOverrideAt_" data-uid="Grid.ChunkHandler.GetTileOverrideAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetTileOverrideAt_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.GetTileOverrideAt(Grid.Placing.Position)">
+    <span dir="auto">GetTileOverrideAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Includes overrides still queued for chunks that haven't been generated.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int? GetTileOverrideAt(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_GetTileRegistry_" data-uid="Grid.ChunkHandler.GetTileRegistry*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_GetTileRegistry" data-uid="Grid.ChunkHandler.GetTileRegistry">
+    <span dir="auto">GetTileRegistry()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TileRegistry GetTileRegistry()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">TileRegistry</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_HasTileOverrideAt_" data-uid="Grid.ChunkHandler.HasTileOverrideAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_HasTileOverrideAt_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.HasTileOverrideAt(Grid.Placing.Position)">
+    <span dir="auto">HasTileOverrideAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Includes overrides still queued for chunks that haven't been generated.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasTileOverrideAt(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_IsTileLoaded_" data-uid="Grid.ChunkHandler.IsTileLoaded*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_IsTileLoaded_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.IsTileLoaded(Grid.Placing.Position)">
+    <span dir="auto">IsTileLoaded(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsTileLoaded(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_IsTileWalkable_" data-uid="Grid.ChunkHandler.IsTileWalkable*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_IsTileWalkable_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.IsTileWalkable(Grid.Placing.Position)">
+    <span dir="auto">IsTileWalkable(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>checks if enemy can walk through this tile</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsTileWalkable(Position at)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_PlaceObject_" data-uid="Grid.ChunkHandler.PlaceObject*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_PlaceObject_Grid_Placing_Position_Grid_Placing_Orientation_Grid_Placing_IPlaceable_System_Boolean_System_Boolean_System_Boolean_" data-uid="Grid.ChunkHandler.PlaceObject(Grid.Placing.Position,Grid.Placing.Orientation,Grid.Placing.IPlaceable,System.Boolean,System.Boolean,System.Boolean)">
+    <span dir="auto">PlaceObject(Position, Orientation, IPlaceable, bool, bool, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Places an IPlaceable in the world. Will fail to place if there is not
+enough space for the given building at the position and orientation.
+If any chunk under it hasn't been generated yet, it is queued instead
+and placed once that chunk is.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool PlaceObject(Position pos, Orientation facing, IPlaceable obj, bool isLoading = false, bool shouldDraw = true, bool fromPlayer = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd><p>The position (worldspace) of where the building should
+be placed</p>
+</dd>
+    <dt><code>facing</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd><p>The direction the building should be facing</p>
+</dd>
+    <dt><code>obj</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd><p>The building to place</p>
+</dd>
+    <dt><code>isLoading</code> <span class="xref">bool</span></dt>
+    <dd><p>If this building has been placed already and
+is just being loaded from a save (and thus needs to be re-placed.) If
+true, will use .Move to set building position rather than .Place</p>
+</dd>
+    <dt><code>shouldDraw</code> <span class="xref">bool</span></dt>
+    <dd><p>If the building should be drawn on the chunk's Tilemap.
+Sometimes, you might be redrawing the tilemap right after anyways, so you'll
+want this to be false to avoid unnecessary tilemap calls.</p>
+</dd>
+    <dt><code>fromPlayer</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd><p>Returns if the building was placed or queued</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_RedrawChunk_" data-uid="Grid.ChunkHandler.RedrawChunk*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_RedrawChunk_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.RedrawChunk(Grid.Placing.Position)">
+    <span dir="auto">RedrawChunk(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RedrawChunk(Position chunkPos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chunkPos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_ReloadChunks_" data-uid="Grid.ChunkHandler.ReloadChunks*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_ReloadChunks" data-uid="Grid.ChunkHandler.ReloadChunks">
+    <span dir="auto">ReloadChunks()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IEnumerator ReloadChunks()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">IEnumerator</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_RemoveObject_" data-uid="Grid.ChunkHandler.RemoveObject*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_RemoveObject_Grid_Placing_IPlaceable_System_Boolean_" data-uid="Grid.ChunkHandler.RemoveObject(Grid.Placing.IPlaceable,System.Boolean)">
+    <span dir="auto">RemoveObject(IPlaceable, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RemoveObject(IPlaceable obj, bool alertPlaceables = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+    <dt><code>alertPlaceables</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_RotateObject_" data-uid="Grid.ChunkHandler.RotateObject*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_RotateObject_Grid_Placing_IPlaceable_Grid_Placing_Orientation_" data-uid="Grid.ChunkHandler.RotateObject(Grid.Placing.IPlaceable,Grid.Placing.Orientation)">
+    <span dir="auto">RotateObject(IPlaceable, Orientation)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Rotates obj to the orientation to. Returns if it was successful</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool RotateObject(IPlaceable obj, Orientation to)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+    <dt><code>to</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_SerializeQueuedPlaceables_" data-uid="Grid.ChunkHandler.SerializeQueuedPlaceables*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_SerializeQueuedPlaceables" data-uid="Grid.ChunkHandler.SerializeQueuedPlaceables">
+    <span dir="auto">SerializeQueuedPlaceables()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JArray SerializeQueuedPlaceables()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">JArray</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_SerializeQueuedTileOverrides_" data-uid="Grid.ChunkHandler.SerializeQueuedTileOverrides*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_SerializeQueuedTileOverrides" data-uid="Grid.ChunkHandler.SerializeQueuedTileOverrides">
+    <span dir="auto">SerializeQueuedTileOverrides()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JArray SerializeQueuedTileOverrides()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">JArray</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_SetChunks_" data-uid="Grid.ChunkHandler.SetChunks*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_SetChunks_System_Collections_Generic_Dictionary_Grid_Placing_Position_Grid_Chunk__" data-uid="Grid.ChunkHandler.SetChunks(System.Collections.Generic.Dictionary{Grid.Placing.Position,Grid.Chunk})">
+    <span dir="auto">SetChunks(Dictionary&lt;Position, Chunk&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetChunks(Dictionary&lt;Position, Chunk&gt; chunks)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chunks</code> <span class="xref">Dictionary</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>, <a class="xref" href="Grid.Chunk.html">Chunk</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_SetSeed_" data-uid="Grid.ChunkHandler.SetSeed*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_SetSeed_System_Int32_" data-uid="Grid.ChunkHandler.SetSeed(System.Int32)">
+    <span dir="auto">SetSeed(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetSeed(int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>seed</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_SetTileOverrideAt_" data-uid="Grid.ChunkHandler.SetTileOverrideAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_SetTileOverrideAt_Grid_Placing_Position_System_Int32_" data-uid="Grid.ChunkHandler.SetTileOverrideAt(Grid.Placing.Position,System.Int32)">
+    <span dir="auto">SetTileOverrideAt(Position, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetTileOverrideAt(Position pos, int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_SetTileOverrideAt_" data-uid="Grid.ChunkHandler.SetTileOverrideAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_SetTileOverrideAt_Grid_Placing_Position_System_Nullable_System_Int32__System_Boolean_" data-uid="Grid.ChunkHandler.SetTileOverrideAt(Grid.Placing.Position,System.Nullable{System.Int32},System.Boolean)">
+    <span dir="auto">SetTileOverrideAt(Position, int?, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Overrides a tile's ground, or clears its override if <code class="paramref">id</code> is null. If its
+chunk hasn't been generated yet, the change is made to the queue applied once it is.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetTileOverrideAt(Position pos, int? id, bool redraw = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>id</code> <span class="xref">int</span>?</dt>
+    <dd></dd>
+    <dt><code>redraw</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_SetTileOverrideAt_" data-uid="Grid.ChunkHandler.SetTileOverrideAt*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_SetTileOverrideAt_Grid_Placing_Position_System_String_" data-uid="Grid.ChunkHandler.SetTileOverrideAt(Grid.Placing.Position,System.String)">
+    <span dir="auto">SetTileOverrideAt(Position, string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetTileOverrideAt(Position pos, string id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_ShiftOrientation_" data-uid="Grid.ChunkHandler.ShiftOrientation*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_ShiftOrientation_Grid_Placing_Orientation_" data-uid="Grid.ChunkHandler.ShiftOrientation(Grid.Placing.Orientation)">
+    <span dir="auto">ShiftOrientation(Orientation)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Orientation ShiftOrientation(Orientation orientation)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>orientation</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_UndestroyBuilding_" data-uid="Grid.ChunkHandler.UndestroyBuilding*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_UndestroyBuilding_Buildings_DestroyedBuilding_" data-uid="Grid.ChunkHandler.UndestroyBuilding(Buildings.DestroyedBuilding)">
+    <span dir="auto">UndestroyBuilding(DestroyedBuilding)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Replaces a destroyed building with a fresh copy of the building it used to be, carrying
+over its blueprint config. Leaves the destroyed building in place and returns false if
+it has no blueprint data, or the original no longer fits.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool UndestroyBuilding(DestroyedBuilding destroyed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>destroyed</code> <a class="xref" href="Buildings.DestroyedBuilding.html">DestroyedBuilding</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkHandler_UpdateTile_" data-uid="Grid.ChunkHandler.UpdateTile*" data-overload></a>
+
+  <h3 id="Grid_ChunkHandler_UpdateTile_Grid_Placing_Position_" data-uid="Grid.ChunkHandler.UpdateTile(Grid.Placing.Position)">
+    <span dir="auto">UpdateTile(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateTile(Position at)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="Grid_ChunkHandler_OnSetup" data-uid="Grid.ChunkHandler.OnSetup">
+    <span dir="auto">OnSetup</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static event ChunkHandler.OnEvent? OnSetup</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.ChunkHandler.html">ChunkHandler</a>.<a class="xref" href="Grid.ChunkHandler.OnEvent.html">OnEvent</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="Grid_ChunkHandler_OnStartedBurning" data-uid="Grid.ChunkHandler.OnStartedBurning">
+    <span dir="auto">OnStartedBurning</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static event ChunkHandler.OnPlaceableEvent? OnStartedBurning</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.ChunkHandler.html">ChunkHandler</a>.<a class="xref" href="Grid.ChunkHandler.OnPlaceableEvent.html">OnPlaceableEvent</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="Grid_ChunkHandler_OnStoppedBurning" data-uid="Grid.ChunkHandler.OnStoppedBurning">
+    <span dir="auto">OnStoppedBurning</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static event ChunkHandler.OnPlaceableEvent? OnStoppedBurning</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.ChunkHandler.html">ChunkHandler</a>.<a class="xref" href="Grid.ChunkHandler.OnPlaceableEvent.html">OnPlaceableEvent</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

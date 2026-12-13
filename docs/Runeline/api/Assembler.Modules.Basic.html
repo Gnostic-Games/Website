@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Basic | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Basic | Runeline API ">
+      
+      <meta name="description" content="Adds basic operations such as MOV, JMP">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Assembler.Modules.Basic">
+
+
+
+  <h1 id="Assembler_Modules_Basic" data-uid="Assembler.Modules.Basic" class="text-break">
+    <span dir="auto">Class Basic</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Assembler</span>.<a class="xref" href="Assembler.Modules.html">Modules</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Assembler.Modules.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Adds basic operations such as MOV, JMP</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class Basic : IModule</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">Basic</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Assembler.VM.Modules.IModule.html">IModule</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="Assembler.Modules.CheapBasic.html">CheapBasic</a></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Assembler_Modules_Basic_Clear_" data-uid="Assembler.Modules.Basic.Clear*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Clear_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Clear(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Clear(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Clear(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_Defaults_" data-uid="Assembler.Modules.Basic.Defaults*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Defaults_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Defaults(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Defaults(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Defaults(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_GetID_" data-uid="Assembler.Modules.Basic.GetID*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_GetID" data-uid="Assembler.Modules.Basic.GetID">
+    <span dir="auto">GetID()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a string ID of this module</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual string GetID()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_Halt_" data-uid="Assembler.Modules.Basic.Halt*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Halt_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Halt(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Halt(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Halt(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_InstructionSet_" data-uid="Assembler.Modules.Basic.InstructionSet*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_InstructionSet_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.InstructionSet(Assembler.VM.Core.VM)">
+    <span dir="auto">InstructionSet(VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an array of operations to be added to the assembler</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Operation[] InstructionSet(VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd><p>The virtual machine of the assembler</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_Jump_" data-uid="Assembler.Modules.Basic.Jump*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Jump_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Jump(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Jump(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Jump(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_Move_" data-uid="Assembler.Modules.Basic.Move*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Move_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Move(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Move(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Move(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_NeededSlots_" data-uid="Assembler.Modules.Basic.NeededSlots*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_NeededSlots" data-uid="Assembler.Modules.Basic.NeededSlots">
+    <span dir="auto">NeededSlots()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an array of storage slot names which will be added
+to the assembler, if it doesn't have them already</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual string[] NeededSlots()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_Position_" data-uid="Assembler.Modules.Basic.Position*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Position_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Position(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Position(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Position(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_Select_" data-uid="Assembler.Modules.Basic.Select*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Select_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Select(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Select(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Points every following call of the named module's operations at that module. Where a
+machine has several modules offering the same operations, the parser insists that this
+is done before any of those operations is called.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Select(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_Take_" data-uid="Assembler.Modules.Basic.Take*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Take_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Take(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Take(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Take(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_Modules_Basic_Wait_" data-uid="Assembler.Modules.Basic.Wait*" data-overload></a>
+
+  <h3 id="Assembler_Modules_Basic_Wait_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Assembler.Modules.Basic.Wait(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Wait(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Wait(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

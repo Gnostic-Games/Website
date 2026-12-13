@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class BuildMenuAdditions | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class BuildMenuAdditions | Runeline API ">
+      
+      <meta name="description" content="Buildings and tabs added to the build menu from code, on top of the  asset. Register them during registration, before a world loads.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Menus.BuildMenuAdditions">
+
+
+
+  <h1 id="Menus_BuildMenuAdditions" data-uid="Menus.BuildMenuAdditions" class="text-break">
+    <span dir="auto">Class BuildMenuAdditions</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Menus.html">Menus</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Menus.Widgets.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Buildings and tabs added to the build menu from code, on top of the <span class="xref">Menus.BuildMenuLayout</span>
+asset. Register them during registration, before a world loads.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class BuildMenuAdditions</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">BuildMenuAdditions</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Menus_BuildMenuAdditions_SEARCH_TAB_ID" data-uid="Menus.BuildMenuAdditions.SEARCH_TAB_ID">
+    <span dir="auto">SEARCH_TAB_ID</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string SEARCH_TAB_ID = &quot;search&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Menus_BuildMenuAdditions_Add_" data-uid="Menus.BuildMenuAdditions.Add*" data-overload></a>
+
+  <h3 id="Menus_BuildMenuAdditions_Add_System_String_System_String_System_Nullable_System_Int32__System_Boolean_" data-uid="Menus.BuildMenuAdditions.Add(System.String,System.String,System.Nullable{System.Int32},System.Boolean)">
+    <span dir="auto">Add(string, string, int?, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds a building to a tab. With no <code class="paramref">row</code>, or one past the last, it goes in
+a row at the bottom of the tab shared by every such building. Unless
+<code class="paramref">availableFromStart</code>, it shows only once unlocked by a quest
+(see <a class="xref" href="Menus.BuildMenuAdditions.html#Menus_BuildMenuAdditions_UnlockWithQuest_System_String_System_String___">UnlockWithQuest(string, params string[])</a>) or in sandbox.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Add(string tabId, string buildingId, int? row = null, bool availableFromStart = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tabId</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>buildingId</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>row</code> <span class="xref">int</span>?</dt>
+    <dd></dd>
+    <dt><code>availableFromStart</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Menus_BuildMenuAdditions_AddTab_" data-uid="Menus.BuildMenuAdditions.AddTab*" data-overload></a>
+
+  <h3 id="Menus_BuildMenuAdditions_AddTab_System_String_UnityEngine_Sprite_" data-uid="Menus.BuildMenuAdditions.AddTab(System.String,UnityEngine.Sprite)">
+    <span dir="auto">AddTab(string, Sprite)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds an empty tab, placed before the search tab.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void AddTab(string tabId, Sprite icon)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tabId</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>icon</code> <span class="xref">Sprite</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Menus_BuildMenuAdditions_Apply_" data-uid="Menus.BuildMenuAdditions.Apply*" data-overload></a>
+
+  <h3 id="Menus_BuildMenuAdditions_Apply_Menus_BuildMenuLayout_Tab___" data-uid="Menus.BuildMenuAdditions.Apply(Menus.BuildMenuLayout.Tab[])">
+    <span dir="auto">Apply(Tab[])</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Copies of <code class="paramref">layout</code>'s tabs with the additions merged in, leaving the asset itself alone.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static BuildMenuLayout.Tab[] Apply(BuildMenuLayout.Tab[] layout)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layout</code> <span class="xref">Tab</span>[]</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Tab</span>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Menus_BuildMenuAdditions_GetQuestUnlocks_" data-uid="Menus.BuildMenuAdditions.GetQuestUnlocks*" data-overload></a>
+
+  <h3 id="Menus_BuildMenuAdditions_GetQuestUnlocks_System_String_" data-uid="Menus.BuildMenuAdditions.GetQuestUnlocks(System.String)">
+    <span dir="auto">GetQuestUnlocks(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IEnumerable&lt;string&gt; GetQuestUnlocks(string questId)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>questId</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">IEnumerable</span>&lt;<span class="xref">string</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Menus_BuildMenuAdditions_UnlockWithQuest_" data-uid="Menus.BuildMenuAdditions.UnlockWithQuest*" data-overload></a>
+
+  <h3 id="Menus_BuildMenuAdditions_UnlockWithQuest_System_String_System_String___" data-uid="Menus.BuildMenuAdditions.UnlockWithQuest(System.String,System.String[])">
+    <span dir="auto">UnlockWithQuest(string, params string[])</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Makes completing a quest unlock buildings. Quest ids are the quest's recipe id, e.g. <code>quest_get_chest</code>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void UnlockWithQuest(string questId, params string[] buildingIds)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>questId</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>buildingIds</code> <span class="xref">string</span>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

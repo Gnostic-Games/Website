@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class PlaceablePicture | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class PlaceablePicture | Runeline API ">
+      
+      <meta name="description" content="Draws placeables into a sprite, layered the way the chunk tilemaps layer them: garnishes, then the placeables themselves, then every overhang stacked back to front.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Grid.PlaceablePicture">
+
+
+
+  <h1 id="Grid_PlaceablePicture" data-uid="Grid.PlaceablePicture" class="text-break">
+    <span dir="auto">Class PlaceablePicture</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Grid.html">Grid</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Root.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Draws placeables into a sprite, layered the way the chunk tilemaps layer them: garnishes,
+then the placeables themselves, then every overhang stacked back to front.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class PlaceablePicture</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">PlaceablePicture</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 id="Grid_PlaceablePicture_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>The tiles are gathered exactly as the placement ghost gathers them, through
+<a class="xref" href="Grid.Chunk.html#Grid_Chunk_GetPlaceableTileId_System_Int32_System_Int32_">GetPlaceableTileId(int, int)</a> and the placeable's own transformation, so a
+picture shows what the placeables actually look like standing in the world: belts
+pointing the right way, curves curving the right way round.</p>
+</div>
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Grid_PlaceablePicture_nativeCellPixels" data-uid="Grid.PlaceablePicture.nativeCellPixels">
+    <span dir="auto">nativeCellPixels</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int nativeCellPixels = 16</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Grid_PlaceablePicture_Destroy_" data-uid="Grid.PlaceablePicture.Destroy*" data-overload></a>
+
+  <h3 id="Grid_PlaceablePicture_Destroy_UnityEngine_Object_" data-uid="Grid.PlaceablePicture.Destroy(UnityEngine.Object)">
+    <span dir="auto">Destroy(Object)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Destroy(Object target)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>target</code> <span class="xref">Object</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_PlaceablePicture_Draw_" data-uid="Grid.PlaceablePicture.Draw*" data-overload></a>
+
+  <h3 id="Grid_PlaceablePicture_Draw_System_Collections_Generic_IEnumerable_Grid_Placing_IPlaceable__System_Int32_" data-uid="Grid.PlaceablePicture.Draw(System.Collections.Generic.IEnumerable{Grid.Placing.IPlaceable},System.Int32)">
+    <span dir="auto">Draw(IEnumerable&lt;IPlaceable&gt;, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The placeables as they already stand, at most <code class="paramref">maxPixels</code> along the
+picture's longer side. The picture covers exactly the cells drawn into, overhangs
+included. Null if there is nothing to draw.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Sprite? Draw(IEnumerable&lt;IPlaceable&gt; placeables, int maxPixels)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>placeables</code> <span class="xref">IEnumerable</span>&lt;<a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>maxPixels</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Sprite</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_PlaceablePicture_OfBuilding_" data-uid="Grid.PlaceablePicture.OfBuilding*" data-overload></a>
+
+  <h3 id="Grid_PlaceablePicture_OfBuilding_System_String_" data-uid="Grid.PlaceablePicture.OfBuilding(System.String)">
+    <span dir="auto">OfBuilding(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>A single building standing on its own, facing up, at its native resolution and cropped
+to its opaque pixels. Cached per id. Null if the id is unknown, there is nothing to draw,
+or building sprites aren't loaded yet.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Sprite? OfBuilding(string id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Sprite</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

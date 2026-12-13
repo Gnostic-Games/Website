@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ChunkGenerator | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ChunkGenerator | Runeline API ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Grid.TerrainGeneration.ChunkGenerator">
+
+
+
+  <h1 id="Grid_TerrainGeneration_ChunkGenerator" data-uid="Grid.TerrainGeneration.ChunkGenerator" class="text-break">
+    <span dir="auto">Class ChunkGenerator</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Grid.html">Grid</a>.<a class="xref" href="Grid.TerrainGeneration.html">TerrainGeneration</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Root.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class ChunkGenerator</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">ChunkGenerator</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_regions" data-uid="Grid.TerrainGeneration.ChunkGenerator.regions">
+    <span dir="auto">regions</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;Position, bool&gt; regions</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>, <span class="xref">bool</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Grid_TerrainGeneration_ChunkGenerator_CreateChunk_" data-uid="Grid.TerrainGeneration.ChunkGenerator.CreateChunk*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_CreateChunk_Grid_Placing_Position_" data-uid="Grid.TerrainGeneration.ChunkGenerator.CreateChunk(Grid.Placing.Position)">
+    <span dir="auto">CreateChunk(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an empty chunk and registers it with the ChunkHandler,
+without generating any terrain into it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Chunk CreateChunk(Position at)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Chunk.html">Chunk</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_TerrainGeneration_ChunkGenerator_GenerateBigStructure_" data-uid="Grid.TerrainGeneration.ChunkGenerator.GenerateBigStructure*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_GenerateBigStructure_Grid_Placing_Position_System_Int32_Grid_TerrainGeneration_StructureTemplate_" data-uid="Grid.TerrainGeneration.ChunkGenerator.GenerateBigStructure(Grid.Placing.Position,System.Int32,Grid.TerrainGeneration.StructureTemplate)">
+    <span dir="auto">GenerateBigStructure(Position, int, StructureTemplate)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void GenerateBigStructure(Position at, int seed, StructureTemplate template)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>seed</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>template</code> <a class="xref" href="Grid.TerrainGeneration.StructureTemplate.html">StructureTemplate</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_TerrainGeneration_ChunkGenerator_GenerateChunk_" data-uid="Grid.TerrainGeneration.ChunkGenerator.GenerateChunk*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_GenerateChunk_Grid_Placing_Position_System_Int32_System_Boolean_System_Collections_Generic_ICollection_Grid_Placing_Position__" data-uid="Grid.TerrainGeneration.ChunkGenerator.GenerateChunk(Grid.Placing.Position,System.Int32,System.Boolean,System.Collections.Generic.ICollection{Grid.Placing.Position})">
+    <span dir="auto">GenerateChunk(Position, int, bool, ICollection&lt;Position&gt;?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Chunk GenerateChunk(Position at, int seed, bool generatePlaceables = false, ICollection&lt;Position&gt;? generated = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>seed</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>generatePlaceables</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+    <dt><code>generated</code> <span class="xref">ICollection</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>&gt;</dt>
+    <dd><p>Collects the position of this and every other chunk
+generated along with it, such as those around a big structure</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Chunk.html">Chunk</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_TerrainGeneration_ChunkGenerator_GenerateChunkStructure_" data-uid="Grid.TerrainGeneration.ChunkGenerator.GenerateChunkStructure*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_GenerateChunkStructure_Grid_TerrainGeneration_StructureEntry_Grid_Placing_Position_System_Boolean_System_Int32_System_Boolean_" data-uid="Grid.TerrainGeneration.ChunkGenerator.GenerateChunkStructure(Grid.TerrainGeneration.StructureEntry,Grid.Placing.Position,System.Boolean,System.Int32,System.Boolean)">
+    <span dir="auto">GenerateChunkStructure(StructureEntry, Position, bool, int, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void GenerateChunkStructure(StructureEntry structure, Position at, bool draw = true, int seed = 0, bool force = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>structure</code> <a class="xref" href="Grid.TerrainGeneration.StructureEntry.html">StructureEntry</a></dt>
+    <dd></dd>
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>draw</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+    <dt><code>seed</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>force</code> <span class="xref">bool</span></dt>
+    <dd><p>Clear destroyable placeables out of the way of everything the structure
+places, and log an error for anything which still can't be placed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_TerrainGeneration_ChunkGenerator_IsEnemy_" data-uid="Grid.TerrainGeneration.ChunkGenerator.IsEnemy*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_IsEnemy_Grid_Placing_IPlaceable_" data-uid="Grid.TerrainGeneration.ChunkGenerator.IsEnemy(Grid.Placing.IPlaceable)">
+    <span dir="auto">IsEnemy(IPlaceable)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsEnemy(IPlaceable building)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>building</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_TerrainGeneration_ChunkGenerator_IsNatural_" data-uid="Grid.TerrainGeneration.ChunkGenerator.IsNatural*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_IsNatural_Grid_Placing_IPlaceable_" data-uid="Grid.TerrainGeneration.ChunkGenerator.IsNatural(Grid.Placing.IPlaceable)">
+    <span dir="auto">IsNatural(IPlaceable)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsNatural(IPlaceable building)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>building</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_TerrainGeneration_ChunkGenerator_TryToGenerateBigStructure_" data-uid="Grid.TerrainGeneration.ChunkGenerator.TryToGenerateBigStructure*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_TryToGenerateBigStructure_Grid_Placing_Position_Grid_TerrainGeneration_Biome_0__0___System_Int32_" data-uid="Grid.TerrainGeneration.ChunkGenerator.TryToGenerateBigStructure(Grid.Placing.Position,Grid.TerrainGeneration.Biome[0:,0:],System.Int32)">
+    <span dir="auto">TryToGenerateBigStructure(Position, Biome[,], int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void TryToGenerateBigStructure(Position at, Biome[,] selectedBiomes, int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>selectedBiomes</code> <a class="xref" href="Grid.TerrainGeneration.Biome.html">Biome</a>[,]</dt>
+    <dd></dd>
+    <dt><code>seed</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="Grid_TerrainGeneration_ChunkGenerator_AddEnemyBase" data-uid="Grid.TerrainGeneration.ChunkGenerator.AddEnemyBase">
+    <span dir="auto">AddEnemyBase</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static event ChunkGenerator.AddEnemyBaseEvent? AddEnemyBase</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.TerrainGeneration.ChunkGenerator.html">ChunkGenerator</a>.<a class="xref" href="Grid.TerrainGeneration.ChunkGenerator.AddEnemyBaseEvent.html">AddEnemyBaseEvent</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

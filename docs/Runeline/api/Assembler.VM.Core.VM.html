@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class VM | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class VM | Runeline API ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Assembler.VM.Core.VM">
+
+
+
+  <h1 id="Assembler_VM_Core_VM" data-uid="Assembler.VM.Core.VM" class="text-break">
+    <span dir="auto">Class VM</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Assembler</span>.<span class="xref">VM</span>.<a class="xref" href="Assembler.VM.Core.html">Core</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Assembler.VM.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class VM</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">VM</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Assembler_VM_Core_VM_modules" data-uid="Assembler.VM.Core.VM.modules">
+    <span dir="auto">modules</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public readonly ModuleTable modules</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">ModuleTable</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_VM_opcodes" data-uid="Assembler.VM.Core.VM.opcodes">
+    <span dir="auto">opcodes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public readonly Dictionary&lt;string, Operation&gt; opcodes</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<span class="xref">string</span>, <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_VM_registers" data-uid="Assembler.VM.Core.VM.registers">
+    <span dir="auto">registers</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public readonly Dictionary&lt;string, Register&gt; registers</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<span class="xref">string</span>, <a class="xref" href="Assembler.VM.Core.Register.html">Register</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_VM_slots" data-uid="Assembler.VM.Core.VM.slots">
+    <span dir="auto">slots</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public readonly Dictionary&lt;string, Storage&gt; slots</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<span class="xref">string</span>, <a class="xref" href="Assembler.VM.Core.Storage.html">Storage</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Assembler_VM_Core_VM_AddOperation_" data-uid="Assembler.VM.Core.VM.AddOperation*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_AddOperation_Assembler_VM_Core_Operation_" data-uid="Assembler.VM.Core.VM.AddOperation(Assembler.VM.Core.Operation)">
+    <span dir="auto">AddOperation(Operation)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddOperation(Operation operation)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>operation</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_AddRegister_" data-uid="Assembler.VM.Core.VM.AddRegister*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_AddRegister_Assembler_VM_Core_Register_" data-uid="Assembler.VM.Core.VM.AddRegister(Assembler.VM.Core.Register)">
+    <span dir="auto">AddRegister(Register)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddRegister(Register register)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>register</code> <a class="xref" href="Assembler.VM.Core.Register.html">Register</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_AddSlot_" data-uid="Assembler.VM.Core.VM.AddSlot*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_AddSlot_Assembler_VM_Core_Storage_" data-uid="Assembler.VM.Core.VM.AddSlot(Assembler.VM.Core.Storage)">
+    <span dir="auto">AddSlot(Storage)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddSlot(Storage slot)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>slot</code> <a class="xref" href="Assembler.VM.Core.Storage.html">Storage</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_Deserialize_" data-uid="Assembler.VM.Core.VM.Deserialize*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_Deserialize_Newtonsoft_Json_Linq_JToken_" data-uid="Assembler.VM.Core.VM.Deserialize(Newtonsoft.Json.Linq.JToken)">
+    <span dir="auto">Deserialize(JToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static VM Deserialize(JToken obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetBit_" data-uid="Assembler.VM.Core.VM.GetBit*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetBit" data-uid="Assembler.VM.Core.VM.GetBit">
+    <span dir="auto">GetBit()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DrillBitShape GetBit()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">DrillBitShape</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetCorner_" data-uid="Assembler.VM.Core.VM.GetCorner*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetCorner" data-uid="Assembler.VM.Core.VM.GetCorner">
+    <span dir="auto">GetCorner()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Corner GetCorner()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Corner</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetDepth_" data-uid="Assembler.VM.Core.VM.GetDepth*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetDepth" data-uid="Assembler.VM.Core.VM.GetDepth">
+    <span dir="auto">GetDepth()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetDepth()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetDiameter_" data-uid="Assembler.VM.Core.VM.GetDiameter*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetDiameter" data-uid="Assembler.VM.Core.VM.GetDiameter">
+    <span dir="auto">GetDiameter()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetDiameter()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetPC_" data-uid="Assembler.VM.Core.VM.GetPC*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetPC" data-uid="Assembler.VM.Core.VM.GetPC">
+    <span dir="auto">GetPC()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetPC()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetPoint1_" data-uid="Assembler.VM.Core.VM.GetPoint1*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetPoint1" data-uid="Assembler.VM.Core.VM.GetPoint1">
+    <span dir="auto">GetPoint1()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FacePoint? GetPoint1()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">FacePoint</span>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetPoint2_" data-uid="Assembler.VM.Core.VM.GetPoint2*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetPoint2" data-uid="Assembler.VM.Core.VM.GetPoint2">
+    <span dir="auto">GetPoint2()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FacePoint? GetPoint2()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">FacePoint</span>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetPos_" data-uid="Assembler.VM.Core.VM.GetPos*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetPos" data-uid="Assembler.VM.Core.VM.GetPos">
+    <span dir="auto">GetPos()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public POS GetPos()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">POS</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetRegister_" data-uid="Assembler.VM.Core.VM.GetRegister*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetRegister_System_String_" data-uid="Assembler.VM.Core.VM.GetRegister(System.String)">
+    <span dir="auto">GetRegister(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetRegister(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_GetWarning_" data-uid="Assembler.VM.Core.VM.GetWarning*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_GetWarning" data-uid="Assembler.VM.Core.VM.GetWarning">
+    <span dir="auto">GetWarning()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? GetWarning()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_JumpTo_" data-uid="Assembler.VM.Core.VM.JumpTo*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_JumpTo_System_Int32_" data-uid="Assembler.VM.Core.VM.JumpTo(System.Int32)">
+    <span dir="auto">JumpTo(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void JumpTo(int position)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>position</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_LoadCode_" data-uid="Assembler.VM.Core.VM.LoadCode*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_LoadCode_System_String_" data-uid="Assembler.VM.Core.VM.LoadCode(System.String)">
+    <span dir="auto">LoadCode(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LoadCode(string program)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>program</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_NextOpArgs_" data-uid="Assembler.VM.Core.VM.NextOpArgs*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_NextOpArgs" data-uid="Assembler.VM.Core.VM.NextOpArgs">
+    <span dir="auto">NextOpArgs()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Operation.Arguments? NextOpArgs()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_NextOpOpcode_" data-uid="Assembler.VM.Core.VM.NextOpOpcode*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_NextOpOpcode" data-uid="Assembler.VM.Core.VM.NextOpOpcode">
+    <span dir="auto">NextOpOpcode()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? NextOpOpcode()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_NextOpPowerConsumption_" data-uid="Assembler.VM.Core.VM.NextOpPowerConsumption*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_NextOpPowerConsumption" data-uid="Assembler.VM.Core.VM.NextOpPowerConsumption">
+    <span dir="auto">NextOpPowerConsumption()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int NextOpPowerConsumption()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_NextOpTime_" data-uid="Assembler.VM.Core.VM.NextOpTime*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_NextOpTime" data-uid="Assembler.VM.Core.VM.NextOpTime">
+    <span dir="auto">NextOpTime()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int NextOpTime()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_RefreshMachine_" data-uid="Assembler.VM.Core.VM.RefreshMachine*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_RefreshMachine" data-uid="Assembler.VM.Core.VM.RefreshMachine">
+    <span dir="auto">RefreshMachine()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RefreshMachine()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_ReleasePresses_" data-uid="Assembler.VM.Core.VM.ReleasePresses*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_ReleasePresses" data-uid="Assembler.VM.Core.VM.ReleasePresses">
+    <span dir="auto">ReleasePresses()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Lifts every die off every slot, letting the items under them spring back.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ReleasePresses()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_RemoveOperation_" data-uid="Assembler.VM.Core.VM.RemoveOperation*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_RemoveOperation_System_String_" data-uid="Assembler.VM.Core.VM.RemoveOperation(System.String)">
+    <span dir="auto">RemoveOperation(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool RemoveOperation(string opcode)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>opcode</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_RemoveRegister_" data-uid="Assembler.VM.Core.VM.RemoveRegister*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_RemoveRegister_System_String_" data-uid="Assembler.VM.Core.VM.RemoveRegister(System.String)">
+    <span dir="auto">RemoveRegister(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool RemoveRegister(string id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_RemoveSlot_" data-uid="Assembler.VM.Core.VM.RemoveSlot*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_RemoveSlot_System_String_" data-uid="Assembler.VM.Core.VM.RemoveSlot(System.String)">
+    <span dir="auto">RemoveSlot(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool RemoveSlot(string id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_Serialize_" data-uid="Assembler.VM.Core.VM.Serialize*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_Serialize" data-uid="Assembler.VM.Core.VM.Serialize">
+    <span dir="auto">Serialize()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JToken Serialize()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetBit_" data-uid="Assembler.VM.Core.VM.SetBit*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetBit_Resources_Core_DrillBitShape_" data-uid="Assembler.VM.Core.VM.SetBit(Resources.Core.DrillBitShape)">
+    <span dir="auto">SetBit(DrillBitShape)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetBit(DrillBitShape bit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>bit</code> <span class="xref">DrillBitShape</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetCorner_" data-uid="Assembler.VM.Core.VM.SetCorner*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetCorner_Resources_Core_Corner_" data-uid="Assembler.VM.Core.VM.SetCorner(Resources.Core.Corner)">
+    <span dir="auto">SetCorner(Corner)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetCorner(Corner corner)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>corner</code> <span class="xref">Corner</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetDefaults_" data-uid="Assembler.VM.Core.VM.SetDefaults*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetDefaults" data-uid="Assembler.VM.Core.VM.SetDefaults">
+    <span dir="auto">SetDefaults()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetDefaults()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetDepth_" data-uid="Assembler.VM.Core.VM.SetDepth*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetDepth_System_Int32_" data-uid="Assembler.VM.Core.VM.SetDepth(System.Int32)">
+    <span dir="auto">SetDepth(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetDepth(int depth)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>depth</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetDiameter_" data-uid="Assembler.VM.Core.VM.SetDiameter*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetDiameter_System_Int32_" data-uid="Assembler.VM.Core.VM.SetDiameter(System.Int32)">
+    <span dir="auto">SetDiameter(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetDiameter(int diameter)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>diameter</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetPC_" data-uid="Assembler.VM.Core.VM.SetPC*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetPC_System_Int32_" data-uid="Assembler.VM.Core.VM.SetPC(System.Int32)">
+    <span dir="auto">SetPC(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetPC(int pc)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pc</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetPoint1_" data-uid="Assembler.VM.Core.VM.SetPoint1*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetPoint1_Resources_Core_FacePoint_" data-uid="Assembler.VM.Core.VM.SetPoint1(Resources.Core.FacePoint)">
+    <span dir="auto">SetPoint1(FacePoint)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetPoint1(FacePoint point)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>point</code> <span class="xref">FacePoint</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetPoint2_" data-uid="Assembler.VM.Core.VM.SetPoint2*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetPoint2_Resources_Core_FacePoint_" data-uid="Assembler.VM.Core.VM.SetPoint2(Resources.Core.FacePoint)">
+    <span dir="auto">SetPoint2(FacePoint)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetPoint2(FacePoint point)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>point</code> <span class="xref">FacePoint</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetPos_" data-uid="Assembler.VM.Core.VM.SetPos*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetPos_Resources_Core_POS_" data-uid="Assembler.VM.Core.VM.SetPos(Resources.Core.POS)">
+    <span dir="auto">SetPos(POS)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetPos(POS pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <span class="xref">POS</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetRegister_" data-uid="Assembler.VM.Core.VM.SetRegister*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetRegister_System_String_System_Int32_" data-uid="Assembler.VM.Core.VM.SetRegister(System.String,System.Int32)">
+    <span dir="auto">SetRegister(string, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetRegister(string name, int value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>value</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_SetWarning_" data-uid="Assembler.VM.Core.VM.SetWarning*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_SetWarning_System_String_" data-uid="Assembler.VM.Core.VM.SetWarning(System.String)">
+    <span dir="auto">SetWarning(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetWarning(string to)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>to</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_Step_" data-uid="Assembler.VM.Core.VM.Step*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_Step" data-uid="Assembler.VM.Core.VM.Step">
+    <span dir="auto">Step()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Step()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Assembler_VM_Core_VM_UnstepPC_" data-uid="Assembler.VM.Core.VM.UnstepPC*" data-overload></a>
+
+  <h3 id="Assembler_VM_Core_VM_UnstepPC" data-uid="Assembler.VM.Core.VM.UnstepPC">
+    <span dir="auto">UnstepPC()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnstepPC()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

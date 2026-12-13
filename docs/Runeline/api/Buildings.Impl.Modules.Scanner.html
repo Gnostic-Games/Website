@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Scanner | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Scanner | Runeline API ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Buildings.Impl.Modules.Scanner">
+
+
+
+  <h1 id="Buildings_Impl_Modules_Scanner" data-uid="Buildings.Impl.Modules.Scanner" class="text-break">
+    <span dir="auto">Class Scanner</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Buildings.html">Buildings</a>.<a class="xref" href="Buildings.Impl.html">Impl</a>.<a class="xref" href="Buildings.Impl.Modules.html">Modules</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Buildings.Impl.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class Scanner : ModuleBuilding, IPlaceable, IDamageable, INeighborly, IInteractable, IBlueprintConfigurable, IModule, IUnrotatable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><a class="xref" href="Grid.Placing.Placeable.html">Placeable</a></div>
+      <div><a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html">ModuleBuilding</a></div>
+      <div><span class="xref">Scanner</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></div>
+      <div><a class="xref" href="Grid.Placing.IDamageable.html">IDamageable</a></div>
+      <div><a class="xref" href="Buildings.Core.INeighborly.html">INeighborly</a></div>
+      <div><a class="xref" href="Buildings.Core.IInteractable.html">IInteractable</a></div>
+      <div><a class="xref" href="Buildings.Core.IBlueprintConfigurable.html">IBlueprintConfigurable</a></div>
+      <div><a class="xref" href="Assembler.VM.Modules.IModule.html">IModule</a></div>
+      <div><a class="xref" href="Buildings.Core.IUnrotatable.html">IUnrotatable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_sheet">ModuleBuilding.sheet</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_state">ModuleBuilding.state</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_module">ModuleBuilding.module</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_Module">ModuleBuilding.Module</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_moduleLabel">ModuleBuilding.moduleLabel</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_core">ModuleBuilding.core</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_OnRemove">ModuleBuilding.OnRemove</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_OnCoreDisconnect">ModuleBuilding.OnCoreDisconnect</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_OnConnectedToCore">ModuleBuilding.OnConnectedToCore</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_GetTileAt_Grid_Placing_Position_">ModuleBuilding.GetTileAt(Position)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_SheetOverhangs">ModuleBuilding.SheetOverhangs()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_Remove">ModuleBuilding.Remove()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_NeighborChanged_Grid_Placing_Position_Grid_Placing_IPlaceable_">ModuleBuilding.NeighborChanged(Position, IPlaceable)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_ConnectToCore_Buildings_Impl_AssemblerController_">ModuleBuilding.ConnectToCore(AssemblerController)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_ConnectedCore">ModuleBuilding.ConnectedCore()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_ShouldDrawPower">ModuleBuilding.ShouldDrawPower()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_PreferredLabel">ModuleBuilding.PreferredLabel()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_SetLabel_System_String_">ModuleBuilding.SetLabel(string)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_Serialize">ModuleBuilding.Serialize()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_GetBlueprintConfig">ModuleBuilding.GetBlueprintConfig()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_ApplyBlueprintConfig_Newtonsoft_Json_Linq_JToken_">ModuleBuilding.ApplyBlueprintConfig(JToken)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_AfterDeserialize_Newtonsoft_Json_Linq_JToken_">ModuleBuilding.AfterDeserialize(JToken)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_Deserialize_Newtonsoft_Json_Linq_JToken_Registries_Core_Sprites_Sheet_System_String_Assembler_VM_Modules_IModule_">ModuleBuilding.Deserialize(JToken, Sheet, string, IModule)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_Interact">ModuleBuilding.Interact()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_GetDescription">ModuleBuilding.GetDescription()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_GetTooltip">ModuleBuilding.GetTooltip()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_GetMachineInfo">ModuleBuilding.GetMachineInfo()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html#Buildings_Impl_Modules_ModuleBuilding_Warn_Assembler_VM_Core_VM_System_String_System_Object___">ModuleBuilding.Warn(VM, string, params object[])</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_position">Placeable.position</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_facing">Placeable.facing</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_defaultSpriteFacing">Placeable.defaultSpriteFacing</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_width">Placeable.width</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_height">Placeable.height</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_pollutionGeneratedTotal">Placeable.pollutionGeneratedTotal</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_DEFAULT_HEALTH">Placeable.DEFAULT_HEALTH</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Die">Placeable.Die</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_maxHealth">Placeable.maxHealth</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_health">Placeable.health</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_burnTime">Placeable.burnTime</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_burnDamagePerSecond">Placeable.burnDamagePerSecond</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_fireSpreadCounter">Placeable.fireSpreadCounter</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_pollutionPerBuilding">Placeable.pollutionPerBuilding</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_id">Placeable.id</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetPosition">Placeable.GetPosition()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetFacing">Placeable.GetFacing()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Move_Grid_Placing_Position_Grid_Placing_Orientation_">Placeable.Move(Position, Orientation)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Place_Grid_Placing_Position_Grid_Placing_Orientation_">Placeable.Place(Position, Orientation)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_RefreshPowerDraw">Placeable.RefreshPowerDraw()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetWidth">Placeable.GetWidth()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetHeight">Placeable.GetHeight()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetShape_Grid_Placing_Orientation_">Placeable.GetShape(Orientation)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetID">Placeable.GetID()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetBurnTime">Placeable.GetBurnTime()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetBurnTime_System_Single_">Placeable.SetBurnTime(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetBurnDamagePerSecond">Placeable.GetBurnDamagePerSecond()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetBurnDamagePerSecond_System_Single_">Placeable.SetBurnDamagePerSecond(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetSpreadCounter">Placeable.GetSpreadCounter()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetSpreadCounter_System_Int32_">Placeable.SetSpreadCounter(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Deserialize_Grid_Placing_IPlaceable_Newtonsoft_Json_Linq_JToken_">Placeable.Deserialize(IPlaceable, JToken)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetTransformation">Placeable.GetTransformation()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Heal_System_Single_">Placeable.Heal(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_TakeDamage_System_Single_Grid_Placing_DamageType_System_Boolean_">Placeable.TakeDamage(float, DamageType, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetDamageMultiplier_Grid_Placing_DamageType_">Placeable.GetDamageMultiplier(DamageType)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetHp">Placeable.GetHp()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetMaxHp">Placeable.GetMaxHp()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetDestroyTime">Placeable.GetDestroyTime()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetPollution">Placeable.GetPollution()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Destroyable">Placeable.Destroyable()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Buildings_Impl_Modules_Scanner__ctor_" data-uid="Buildings.Impl.Modules.Scanner.#ctor*" data-overload></a>
+
+  <h3 id="Buildings_Impl_Modules_Scanner__ctor" data-uid="Buildings.Impl.Modules.Scanner.#ctor">
+    <span dir="auto">Scanner()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Scanner()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Buildings_Impl_Modules_Scanner_Deserialize_" data-uid="Buildings.Impl.Modules.Scanner.Deserialize*" data-overload></a>
+
+  <h3 id="Buildings_Impl_Modules_Scanner_Deserialize_Newtonsoft_Json_Linq_JToken_" data-uid="Buildings.Impl.Modules.Scanner.Deserialize(Newtonsoft.Json.Linq.JToken)">
+    <span dir="auto">Deserialize(JToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Scanner Deserialize(JToken obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Buildings.Impl.Modules.Scanner.html">Scanner</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_Modules_Scanner_InstructionSet_" data-uid="Buildings.Impl.Modules.Scanner.InstructionSet*" data-overload></a>
+
+  <h3 id="Buildings_Impl_Modules_Scanner_InstructionSet_Assembler_VM_Core_VM_" data-uid="Buildings.Impl.Modules.Scanner.InstructionSet(Assembler.VM.Core.VM)">
+    <span dir="auto">InstructionSet(VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an array of operations to be added to the assembler</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Operation[] InstructionSet(VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd><p>The virtual machine of the assembler</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_Modules_Scanner_NeededRegisters_" data-uid="Buildings.Impl.Modules.Scanner.NeededRegisters*" data-overload></a>
+
+  <h3 id="Buildings_Impl_Modules_Scanner_NeededRegisters" data-uid="Buildings.Impl.Modules.Scanner.NeededRegisters">
+    <span dir="auto">NeededRegisters()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an array of register names which will be added
+to the assembler, if it doesn't have them already</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string[] NeededRegisters()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_Modules_Scanner_Scan_" data-uid="Buildings.Impl.Modules.Scanner.Scan*" data-overload></a>
+
+  <h3 id="Buildings_Impl_Modules_Scanner_Scan_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_" data-uid="Buildings.Impl.Modules.Scanner.Scan(Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM)">
+    <span dir="auto">Scan(Arguments, VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Scan(Operation.Arguments args, VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>args</code> <a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a></dt>
+    <dd></dd>
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

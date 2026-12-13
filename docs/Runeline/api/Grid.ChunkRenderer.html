@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ChunkRenderer | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ChunkRenderer | Runeline API ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Grid.ChunkRenderer">
+
+
+
+  <h1 id="Grid_ChunkRenderer" data-uid="Grid.ChunkRenderer" class="text-break">
+    <span dir="auto">Class ChunkRenderer</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Grid.html">Grid</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Root.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class ChunkRenderer : ChunkCore</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><a class="xref" href="Grid.ChunkCore.html">ChunkCore</a></div>
+      <div><span class="xref">ChunkRenderer</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="Grid.ChunkCore.html#Grid_ChunkCore_CHUNK_SIZE">ChunkCore.CHUNK_SIZE</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.ChunkCore.html#Grid_ChunkCore_SetChunks_System_Collections_Generic_Dictionary_Grid_Placing_Position_Grid_Chunk__">ChunkCore.SetChunks(Dictionary&lt;Position, Chunk&gt;)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Grid_ChunkRenderer__ctor_" data-uid="Grid.ChunkRenderer.#ctor*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer__ctor_System_Collections_Generic_Dictionary_System_Int32_Grid_ChunkPool__System_Collections_Generic_Dictionary_Grid_Placing_Position_Grid_Chunk__Grid_Views_TallPlaceableRenderer_" data-uid="Grid.ChunkRenderer.#ctor(System.Collections.Generic.Dictionary{System.Int32,Grid.ChunkPool},System.Collections.Generic.Dictionary{Grid.Placing.Position,Grid.Chunk},Grid.Views.TallPlaceableRenderer)">
+    <span dir="auto">ChunkRenderer(Dictionary&lt;int, ChunkPool&gt;, Dictionary&lt;Position, Chunk&gt;, TallPlaceableRenderer)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ChunkRenderer(Dictionary&lt;int, ChunkPool&gt; chunkPools, Dictionary&lt;Position, Chunk&gt; chunks, TallPlaceableRenderer tallRenderer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chunkPools</code> <span class="xref">Dictionary</span>&lt;<span class="xref">int</span>, <a class="xref" href="Grid.ChunkPool.html">ChunkPool</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>chunks</code> <span class="xref">Dictionary</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>, <a class="xref" href="Grid.Chunk.html">Chunk</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>tallRenderer</code> <span class="xref">TallPlaceableRenderer</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Grid_ChunkRenderer_AdoptOverhangsFromNeighbors_" data-uid="Grid.ChunkRenderer.AdoptOverhangsFromNeighbors*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer_AdoptOverhangsFromNeighbors_Grid_Placing_Position_" data-uid="Grid.ChunkRenderer.AdoptOverhangsFromNeighbors(Grid.Placing.Position)">
+    <span dir="auto">AdoptOverhangsFromNeighbors(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Notes on a freshly created chunk every placeable around it which overhangs into
+it. A placeable only tells a chunk about its overhang while being drawn, and a
+chunk which didn't exist back then never got told — ChunkHandler.GetOverhangAt
+finds overhangs purely from those notes, so without this the overhang can't be
+clicked past the border of the newer chunk.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AdoptOverhangsFromNeighbors(Position chunkPos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chunkPos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd><p>The chunk which has just come into existence</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkRenderer_DrawPlaceable_" data-uid="Grid.ChunkRenderer.DrawPlaceable*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer_DrawPlaceable_Grid_Placing_IPlaceable_Grid_Placing_Position_Grid_Placing_Position_System_Boolean_" data-uid="Grid.ChunkRenderer.DrawPlaceable(Grid.Placing.IPlaceable,Grid.Placing.Position,Grid.Placing.Position,System.Boolean)">
+    <span dir="auto">DrawPlaceable(IPlaceable, Position, Position, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DrawPlaceable(IPlaceable obj, Position pos, Position shape, bool oughtNotePlaceable)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>shape</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>oughtNotePlaceable</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkRenderer_DrawTilemap_" data-uid="Grid.ChunkRenderer.DrawTilemap*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer_DrawTilemap_Grid_Placing_Position_Grid_ChunkPoolManager_ChunkObjectData_" data-uid="Grid.ChunkRenderer.DrawTilemap(Grid.Placing.Position,Grid.ChunkPoolManager.ChunkObjectData)">
+    <span dir="auto">DrawTilemap(Position, ChunkObjectData)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Makes a tilemap reflect a chunk's tiles &amp; placeables</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void DrawTilemap(Position chunkPos, ChunkPoolManager.ChunkObjectData chunkData)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chunkPos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd><p>The position of the chunk to reflect</p>
+</dd>
+    <dt><code>chunkData</code> <a class="xref" href="Grid.ChunkPoolManager.html">ChunkPoolManager</a>.<a class="xref" href="Grid.ChunkPoolManager.ChunkObjectData.html">ChunkObjectData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkRenderer_ErasePlaceable_" data-uid="Grid.ChunkRenderer.ErasePlaceable*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer_ErasePlaceable_Grid_Placing_IPlaceable_" data-uid="Grid.ChunkRenderer.ErasePlaceable(Grid.Placing.IPlaceable)">
+    <span dir="auto">ErasePlaceable(IPlaceable)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Takes the placeable's footprint off every chunk object showing it, and drops its
+view if it has one. Leaves the chunks' own records of it alone.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ErasePlaceable(IPlaceable obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkRenderer_JustNotePlaceable_" data-uid="Grid.ChunkRenderer.JustNotePlaceable*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer_JustNotePlaceable_Grid_Placing_IPlaceable_Grid_Placing_Position_Grid_Placing_Position_" data-uid="Grid.ChunkRenderer.JustNotePlaceable(Grid.Placing.IPlaceable,Grid.Placing.Position,Grid.Placing.Position)">
+    <span dir="auto">JustNotePlaceable(IPlaceable, Position, Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void JustNotePlaceable(IPlaceable obj, Position pos, Position shape)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>shape</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkRenderer_PlaceableTilesChanged_" data-uid="Grid.ChunkRenderer.PlaceableTilesChanged*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer_PlaceableTilesChanged_Grid_Placing_IPlaceable_" data-uid="Grid.ChunkRenderer.PlaceableTilesChanged(Grid.Placing.IPlaceable)">
+    <span dir="auto">PlaceableTilesChanged(IPlaceable)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void PlaceableTilesChanged(IPlaceable placeable)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>placeable</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkRenderer_RecalculateNeighborBorder_" data-uid="Grid.ChunkRenderer.RecalculateNeighborBorder*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer_RecalculateNeighborBorder_UnityEngine_Texture2D_Grid_Placing_Position_" data-uid="Grid.ChunkRenderer.RecalculateNeighborBorder(UnityEngine.Texture2D,Grid.Placing.Position)">
+    <span dir="auto">RecalculateNeighborBorder(Texture2D, Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Recalculates what the tileIDs on the border of this chunk are and applies
+the updated version to the texture</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RecalculateNeighborBorder(Texture2D tileDataTex, Position chunkPos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>tileDataTex</code> <span class="xref">Texture2D</span></dt>
+    <dd></dd>
+    <dt><code>chunkPos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_ChunkRenderer_ReleaseViews_" data-uid="Grid.ChunkRenderer.ReleaseViews*" data-overload></a>
+
+  <h3 id="Grid_ChunkRenderer_ReleaseViews_Grid_ChunkPoolManager_ChunkObjectData_" data-uid="Grid.ChunkRenderer.ReleaseViews(Grid.ChunkPoolManager.ChunkObjectData)">
+    <span dir="auto">ReleaseViews(ChunkObjectData)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ReleaseViews(ChunkPoolManager.ChunkObjectData chunkData)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>chunkData</code> <a class="xref" href="Grid.ChunkPoolManager.html">ChunkPoolManager</a>.<a class="xref" href="Grid.ChunkPoolManager.ChunkObjectData.html">ChunkObjectData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

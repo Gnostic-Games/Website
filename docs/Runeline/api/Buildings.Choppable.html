@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Choppable | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Choppable | Runeline API ">
+      
+      <meta name="description" content="Something choppable. A choppable can be harvested one item at a time (see the tree cutter&#39;s chopByPiece), so it remembers how much of its yield has already been taken out of it: whoever fells it afterwards only gets the rest. What it yields is its recipe, in recipe order.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Buildings.Choppable">
+
+
+
+  <h1 id="Buildings_Choppable" data-uid="Buildings.Choppable" class="text-break">
+    <span dir="auto">Class Choppable</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Buildings.html">Buildings</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Buildings.Impl.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Something choppable. A choppable can be harvested one item at a time (see the tree
+cutter's chopByPiece), so it remembers how much of its yield has already been taken
+out of it: whoever fells it afterwards only gets the rest. What it yields is its
+recipe, in recipe order.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class Choppable : Decor, IPlaceable, IDamageable, IUnrotatable, IHasOverhang, IColliderConscious, IUnblueprintable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><a class="xref" href="Grid.Placing.Placeable.html">Placeable</a></div>
+      <div><a class="xref" href="Buildings.Decor.html">Decor</a></div>
+      <div><span class="xref">Choppable</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></div>
+      <div><a class="xref" href="Grid.Placing.IDamageable.html">IDamageable</a></div>
+      <div><a class="xref" href="Buildings.Core.IUnrotatable.html">IUnrotatable</a></div>
+      <div><a class="xref" href="Buildings.Core.IHasOverhang.html">IHasOverhang</a></div>
+      <div><a class="xref" href="Buildings.Core.IColliderConscious.html">IColliderConscious</a></div>
+      <div><a class="xref" href="Buildings.Core.IUnblueprintable.html">IUnblueprintable</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="Buildings.EnemyCorpse.html">EnemyCorpse</a></div>
+      <div><a class="xref" href="Buildings.FallenCloud.html">FallenCloud</a></div>
+      <div><a class="xref" href="Buildings.FireCrystal.html">FireCrystal</a></div>
+      <div><a class="xref" href="Buildings.FogTree.html">FogTree</a></div>
+      <div><a class="xref" href="Buildings.Tree.html">Tree</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="Buildings.Decor.html#Buildings_Decor_sheet">Decor.sheet</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Decor.html#Buildings_Decor_state">Decor.state</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Decor.html#Buildings_Decor_GetTileAt_Grid_Placing_Position_">Decor.GetTileAt(Position)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Decor.html#Buildings_Decor_GetDestroyTime">Decor.GetDestroyTime()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Decor.html#Buildings_Decor_GetOverhangs">Decor.GetOverhangs()</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Decor.html#Buildings_Decor_ReceiveColliderChecker_System_Func_System_Int32_System_Boolean__">Decor.ReceiveColliderChecker(Func&lt;int, bool&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Decor.html#Buildings_Decor_Destroyable">Decor.Destroyable()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_position">Placeable.position</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_facing">Placeable.facing</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_defaultSpriteFacing">Placeable.defaultSpriteFacing</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_width">Placeable.width</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_height">Placeable.height</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_pollutionGeneratedTotal">Placeable.pollutionGeneratedTotal</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_DEFAULT_HEALTH">Placeable.DEFAULT_HEALTH</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Die">Placeable.Die</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_maxHealth">Placeable.maxHealth</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_health">Placeable.health</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_burnTime">Placeable.burnTime</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_burnDamagePerSecond">Placeable.burnDamagePerSecond</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_fireSpreadCounter">Placeable.fireSpreadCounter</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_pollutionPerBuilding">Placeable.pollutionPerBuilding</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_id">Placeable.id</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetPosition">Placeable.GetPosition()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetFacing">Placeable.GetFacing()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Move_Grid_Placing_Position_Grid_Placing_Orientation_">Placeable.Move(Position, Orientation)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Place_Grid_Placing_Position_Grid_Placing_Orientation_">Placeable.Place(Position, Orientation)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Remove">Placeable.Remove()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_ShouldDrawPower">Placeable.ShouldDrawPower()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_RefreshPowerDraw">Placeable.RefreshPowerDraw()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetWidth">Placeable.GetWidth()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetHeight">Placeable.GetHeight()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetShape_Grid_Placing_Orientation_">Placeable.GetShape(Orientation)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetID">Placeable.GetID()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetBurnTime">Placeable.GetBurnTime()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetBurnTime_System_Single_">Placeable.SetBurnTime(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetBurnDamagePerSecond">Placeable.GetBurnDamagePerSecond()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetBurnDamagePerSecond_System_Single_">Placeable.SetBurnDamagePerSecond(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetSpreadCounter">Placeable.GetSpreadCounter()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetSpreadCounter_System_Int32_">Placeable.SetSpreadCounter(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Deserialize_Grid_Placing_IPlaceable_Newtonsoft_Json_Linq_JToken_">Placeable.Deserialize(IPlaceable, JToken)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_AfterDeserialize_Newtonsoft_Json_Linq_JToken_">Placeable.AfterDeserialize(JToken)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetTransformation">Placeable.GetTransformation()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Heal_System_Single_">Placeable.Heal(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_TakeDamage_System_Single_Grid_Placing_DamageType_System_Boolean_">Placeable.TakeDamage(float, DamageType, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetDamageMultiplier_Grid_Placing_DamageType_">Placeable.GetDamageMultiplier(DamageType)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetHp">Placeable.GetHp()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetMaxHp">Placeable.GetMaxHp()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetPollution">Placeable.GetPollution()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Buildings_Choppable__ctor_" data-uid="Buildings.Choppable.#ctor*" data-overload></a>
+
+  <h3 id="Buildings_Choppable__ctor_System_String_Registries_Core_Sprites_Sheet_System_Single_System_Int32_System_Int32_System_Boolean_System_Collections_Generic_Dictionary_Grid_Placing_Position_System_Int32__System_Boolean_" data-uid="Buildings.Choppable.#ctor(System.String,Registries.Core.Sprites.Sheet,System.Single,System.Int32,System.Int32,System.Boolean,System.Collections.Generic.Dictionary{Grid.Placing.Position,System.Int32},System.Boolean)">
+    <span dir="auto">Choppable(string, Sheet, float, int, int, bool, Dictionary&lt;Position, int&gt;?, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Choppable(string id, Sheet sheet, float destroyTime, int width = 1, int height = 1, bool overPlayer = false, Dictionary&lt;Position, int&gt;? overhangs = null, bool breakable = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>sheet</code> <a class="xref" href="Registries.Core.Sprites.Sheet.html">Sheet</a></dt>
+    <dd></dd>
+    <dt><code>destroyTime</code> <span class="xref">float</span></dt>
+    <dd></dd>
+    <dt><code>width</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>height</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>overPlayer</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+    <dt><code>overhangs</code> <span class="xref">Dictionary</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>, <span class="xref">int</span>&gt;</dt>
+    <dd></dd>
+    <dt><code>breakable</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Buildings_Choppable_Deserialize_" data-uid="Buildings.Choppable.Deserialize*" data-overload></a>
+
+  <h3 id="Buildings_Choppable_Deserialize_Buildings_Choppable_Newtonsoft_Json_Linq_JToken_" data-uid="Buildings.Choppable.Deserialize(Buildings.Choppable,Newtonsoft.Json.Linq.JToken)">
+    <span dir="auto">Deserialize(Choppable, JToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IPlaceable Deserialize(Choppable choppable, JToken obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>choppable</code> <a class="xref" href="Buildings.Choppable.html">Choppable</a></dt>
+    <dd></dd>
+    <dt><code>obj</code> <span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Choppable_IsEmpty_" data-uid="Buildings.Choppable.IsEmpty*" data-overload></a>
+
+  <h3 id="Buildings_Choppable_IsEmpty" data-uid="Buildings.Choppable.IsEmpty">
+    <span dir="auto">IsEmpty()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsEmpty()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Choppable_NextItem_" data-uid="Buildings.Choppable.NextItem*" data-overload></a>
+
+  <h3 id="Buildings_Choppable_NextItem" data-uid="Buildings.Choppable.NextItem">
+    <span dir="auto">NextItem()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The id of the next item still inside, or null if there is none left.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? NextItem()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Choppable_RemainingYield_" data-uid="Buildings.Choppable.RemainingYield*" data-overload></a>
+
+  <h3 id="Buildings_Choppable_RemainingYield" data-uid="Buildings.Choppable.RemainingYield">
+    <span dir="auto">RemainingYield()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>What is still inside, in recipe order. Empty once it has been chopped bare.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RecipePart[] RemainingYield()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.RecipePart.html">RecipePart</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Choppable_ResetChopped_" data-uid="Buildings.Choppable.ResetChopped*" data-overload></a>
+
+  <h3 id="Buildings_Choppable_ResetChopped" data-uid="Buildings.Choppable.ResetChopped">
+    <span dir="auto">ResetChopped()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Makes this whole again, so that everything its recipe holds can be chopped out of
+it once more.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected void ResetChopped()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Choppable_Serialize_" data-uid="Buildings.Choppable.Serialize*" data-overload></a>
+
+  <h3 id="Buildings_Choppable_Serialize" data-uid="Buildings.Choppable.Serialize">
+    <span dir="auto">Serialize()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override JToken Serialize()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Choppable_TakeItem_" data-uid="Buildings.Choppable.TakeItem*" data-overload></a>
+
+  <h3 id="Buildings_Choppable_TakeItem" data-uid="Buildings.Choppable.TakeItem">
+    <span dir="auto">TakeItem()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Chops a single item out, returning its id, or null if there was nothing left
+to take.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? TakeItem()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

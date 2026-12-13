@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class RecipeRegistry | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class RecipeRegistry | Runeline API ">
+      
+      <meta name="description" content="Where the resource cost of placeables are defined. Since the resource cost is equivalent to the resources gained after breaking a building, this in turn means this will be where you define the resources you gain from harvesting natural resources (e.g. breaking a tree.) For more info, see /Docs/Registries/resourceregistry.md">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Registries.Core.RecipeRegistry">
+
+
+
+  <h1 id="Registries_Core_RecipeRegistry" data-uid="Registries.Core.RecipeRegistry" class="text-break">
+    <span dir="auto">Class RecipeRegistry</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Registries</span>.<a class="xref" href="Registries.Core.html">Core</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Registries.Core.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Where the resource cost of placeables are
+defined. Since the resource cost is equivalent to the resources gained after
+breaking a building, this in turn means this will be where you define the
+resources you gain from harvesting natural resources (e.g. breaking a tree.)</p>
+<p>For more info, see /Docs/Registries/resourceregistry.md</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class RecipeRegistry</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">RecipeRegistry</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Registries_Core_RecipeRegistry_AddEntry_" data-uid="Registries.Core.RecipeRegistry.AddEntry*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_AddEntry_System_String_Registries_Core_RecipePart___" data-uid="Registries.Core.RecipeRegistry.AddEntry(System.String,Registries.Core.RecipePart[])">
+    <span dir="auto">AddEntry(string, params RecipePart[])</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void AddEntry(string buildingID, params RecipePart[] recipeParts)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>buildingID</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>recipeParts</code> <a class="xref" href="Registries.Core.RecipePart.html">RecipePart</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_RecipeRegistry_AddNatural_" data-uid="Registries.Core.RecipeRegistry.AddNatural*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_AddNatural_System_String_Registries_Core_RecipePart___System_String_" data-uid="Registries.Core.RecipeRegistry.AddNatural(System.String,Registries.Core.RecipePart[],System.String)">
+    <span dir="auto">AddNatural(string, RecipePart[], string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers what breaking something found in the world drops, as opposed to what a building costs.
+Drops are made from their ids alone, so none of the parts may name a shape.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void AddNatural(string id, RecipePart[] recipeParts, string droppedBy = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>recipeParts</code> <a class="xref" href="Registries.Core.RecipePart.html">RecipePart</a>[]</dt>
+    <dd></dd>
+    <dt><code>droppedBy</code> <span class="xref">string</span></dt>
+    <dd><p>The placeable that drops it, for a recipe id that isn't a placeable itself.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_RecipeRegistry_DroppedBy_" data-uid="Registries.Core.RecipeRegistry.DroppedBy*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_DroppedBy_System_String_" data-uid="Registries.Core.RecipeRegistry.DroppedBy(System.String)">
+    <span dir="auto">DroppedBy(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The placeable that drops a natural recipe, or null for a building's cost.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string DroppedBy(string id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_RecipeRegistry_GetEntries_" data-uid="Registries.Core.RecipeRegistry.GetEntries*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_GetEntries" data-uid="Registries.Core.RecipeRegistry.GetEntries">
+    <span dir="auto">GetEntries()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Dictionary&lt;string, RecipeRegistryEntry&gt; GetEntries()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<span class="xref">string</span>, <a class="xref" href="Registries.Core.RecipeRegistryEntry.html">RecipeRegistryEntry</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_RecipeRegistry_GetEntry_" data-uid="Registries.Core.RecipeRegistry.GetEntry*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_GetEntry_System_String_" data-uid="Registries.Core.RecipeRegistry.GetEntry(System.String)">
+    <span dir="auto">GetEntry(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static RecipeRegistryEntry GetEntry(string buildingID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>buildingID</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.RecipeRegistryEntry.html">RecipeRegistryEntry</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_RecipeRegistry_GetRecipeParts_" data-uid="Registries.Core.RecipeRegistry.GetRecipeParts*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_GetRecipeParts_System_String_" data-uid="Registries.Core.RecipeRegistry.GetRecipeParts(System.String)">
+    <span dir="auto">GetRecipeParts(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static RecipePart[] GetRecipeParts(string buildingID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>buildingID</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.RecipePart.html">RecipePart</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_RecipeRegistry_HasEntry_" data-uid="Registries.Core.RecipeRegistry.HasEntry*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_HasEntry_System_String_" data-uid="Registries.Core.RecipeRegistry.HasEntry(System.String)">
+    <span dir="auto">HasEntry(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasEntry(string buildingID)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>buildingID</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_RecipeRegistry_IsNatural_" data-uid="Registries.Core.RecipeRegistry.IsNatural*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_IsNatural_System_String_" data-uid="Registries.Core.RecipeRegistry.IsNatural(System.String)">
+    <span dir="auto">IsNatural(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsNatural(string id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_RecipeRegistry_SingleItemRecipe_" data-uid="Registries.Core.RecipeRegistry.SingleItemRecipe*" data-overload></a>
+
+  <h3 id="Registries_Core_RecipeRegistry_SingleItemRecipe_Resources_Core_IResource_System_Int32_" data-uid="Registries.Core.RecipeRegistry.SingleItemRecipe(Resources.Core.IResource,System.Int32)">
+    <span dir="auto">SingleItemRecipe(IResource, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static RecipePart[] SingleItemRecipe(IResource item, int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>item</code> <span class="xref">IResource</span></dt>
+    <dd></dd>
+    <dt><code>count</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.RecipePart.html">RecipePart</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

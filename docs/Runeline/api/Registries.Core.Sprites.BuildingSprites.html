@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class BuildingSprites | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class BuildingSprites | Runeline API ">
+      
+      <meta name="description" content="Every building sprite sheet, and the atlas they are packed into. Sheets are registered first, then  packs their frames and makes their sprites; after that nothing more can be registered.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Registries.Core.Sprites.BuildingSprites">
+
+
+
+  <h1 id="Registries_Core_Sprites_BuildingSprites" data-uid="Registries.Core.Sprites.BuildingSprites" class="text-break">
+    <span dir="auto">Class BuildingSprites</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Registries</span>.<a class="xref" href="Registries.Core.html">Core</a>.<a class="xref" href="Registries.Core.Sprites.html">Sprites</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Registries.Core.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Every building sprite sheet, and the atlas they are packed into. Sheets are registered
+first, then <a class="xref" href="Registries.Core.Sprites.BuildingSprites.html#Registries_Core_Sprites_BuildingSprites_Freeze">Freeze()</a> packs their frames and makes their sprites; after that
+nothing more can be registered.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class BuildingSprites</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">BuildingSprites</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_MAX_PAGE" data-uid="Registries.Core.Sprites.BuildingSprites.MAX_PAGE">
+    <span dir="auto">MAX_PAGE</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int MAX_PAGE = 2048</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_Clear_" data-uid="Registries.Core.Sprites.BuildingSprites.Clear*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_Clear" data-uid="Registries.Core.Sprites.BuildingSprites.Clear">
+    <span dir="auto">Clear()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Forgets every sheet and destroys the atlas, so registration can start over.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Clear()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_EnsureLoadedInEditor_" data-uid="Registries.Core.Sprites.BuildingSprites.EnsureLoadedInEditor*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_EnsureLoadedInEditor" data-uid="Registries.Core.Sprites.BuildingSprites.EnsureLoadedInEditor">
+    <span dir="auto">EnsureLoadedInEditor()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers the built-in sheets and freezes, for editor tools working outside play mode.
+Does nothing if building sprites are already frozen.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void EnsureLoadedInEditor()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_Freeze_" data-uid="Registries.Core.Sprites.BuildingSprites.Freeze*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_Freeze" data-uid="Registries.Core.Sprites.BuildingSprites.Freeze">
+    <span dir="auto">Freeze()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Packs every frame into atlas pages and makes the sprites. Nothing can be registered afterwards.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Freeze()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_Get_" data-uid="Registries.Core.Sprites.BuildingSprites.Get*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_Get_System_String_" data-uid="Registries.Core.Sprites.BuildingSprites.Get(System.String)">
+    <span dir="auto">Get(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Sheet Get(string key)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.Sprites.Sheet.html">Sheet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetAnimation_" data-uid="Registries.Core.Sprites.BuildingSprites.GetAnimation*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetAnimation_System_Int32_" data-uid="Registries.Core.Sprites.BuildingSprites.GetAnimation(System.Int32)">
+    <span dir="auto">GetAnimation(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static SheetAnimation GetAnimation(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.Sprites.SheetAnimation.html">SheetAnimation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetCollision_" data-uid="Registries.Core.Sprites.BuildingSprites.GetCollision*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetCollision_System_Int32_" data-uid="Registries.Core.Sprites.BuildingSprites.GetCollision(System.Int32)">
+    <span dir="auto">GetCollision(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static SheetCollision GetCollision(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.Sprites.SheetCollision.html">SheetCollision</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetIdLimit_" data-uid="Registries.Core.Sprites.BuildingSprites.GetIdLimit*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetIdLimit" data-uid="Registries.Core.Sprites.BuildingSprites.GetIdLimit">
+    <span dir="auto">GetIdLimit()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int GetIdLimit()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetPages_" data-uid="Registries.Core.Sprites.BuildingSprites.GetPages*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetPages" data-uid="Registries.Core.Sprites.BuildingSprites.GetPages">
+    <span dir="auto">GetPages()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyList&lt;Texture2D&gt; GetPages()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">IReadOnlyList</span>&lt;<span class="xref">Texture2D</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetPixels_" data-uid="Registries.Core.Sprites.BuildingSprites.GetPixels*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetPixels_System_Int32_System_Int32_" data-uid="Registries.Core.Sprites.BuildingSprites.GetPixels(System.Int32,System.Int32)">
+    <span dir="auto">GetPixels(int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>One frame of a cell, rows from the bottom up, or null if it draws nothing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Color32[]? GetPixels(int id, int frame = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>frame</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Color32</span>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetSheetOf_" data-uid="Registries.Core.Sprites.BuildingSprites.GetSheetOf*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetSheetOf_System_Int32_" data-uid="Registries.Core.Sprites.BuildingSprites.GetSheetOf(System.Int32)">
+    <span dir="auto">GetSheetOf(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Sheet? GetSheetOf(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.Sprites.Sheet.html">Sheet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetSheets_" data-uid="Registries.Core.Sprites.BuildingSprites.GetSheets*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetSheets" data-uid="Registries.Core.Sprites.BuildingSprites.GetSheets">
+    <span dir="auto">GetSheets()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyCollection&lt;Sheet&gt; GetSheets()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">IReadOnlyCollection</span>&lt;<a class="xref" href="Registries.Core.Sprites.Sheet.html">Sheet</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetSprites_" data-uid="Registries.Core.Sprites.BuildingSprites.GetSprites*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetSprites_System_Int32_" data-uid="Registries.Core.Sprites.BuildingSprites.GetSprites(System.Int32)">
+    <span dir="auto">GetSprites(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Every frame of a cell, or null if it draws nothing. Only once frozen.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Sprite[]? GetSprites(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Sprite</span>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_GetVersion_" data-uid="Registries.Core.Sprites.BuildingSprites.GetVersion*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_GetVersion" data-uid="Registries.Core.Sprites.BuildingSprites.GetVersion">
+    <span dir="auto">GetVersion()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Goes up every time the atlas is rebuilt, so anything made from it knows to remake itself.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int GetVersion()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_IsCollidable_" data-uid="Registries.Core.Sprites.BuildingSprites.IsCollidable*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_IsCollidable_System_Int32_" data-uid="Registries.Core.Sprites.BuildingSprites.IsCollidable(System.Int32)">
+    <span dir="auto">IsCollidable(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsCollidable(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_IsEmpty_" data-uid="Registries.Core.Sprites.BuildingSprites.IsEmpty*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_IsEmpty_System_Int32_" data-uid="Registries.Core.Sprites.BuildingSprites.IsEmpty(System.Int32)">
+    <span dir="auto">IsEmpty(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsEmpty(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_IsFrozen_" data-uid="Registries.Core.Sprites.BuildingSprites.IsFrozen*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_IsFrozen" data-uid="Registries.Core.Sprites.BuildingSprites.IsFrozen">
+    <span dir="auto">IsFrozen()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsFrozen()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_Register_" data-uid="Registries.Core.Sprites.BuildingSprites.Register*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_Register_Registries_Core_Sprites_SheetDefinition_Registries_Core_Sprites_ISheetImages_" data-uid="Registries.Core.Sprites.BuildingSprites.Register(Registries.Core.Sprites.SheetDefinition,Registries.Core.Sprites.ISheetImages)">
+    <span dir="auto">Register(SheetDefinition, ISheetImages)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Sheet Register(SheetDefinition definition, ISheetImages images)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>definition</code> <a class="xref" href="Registries.Core.Sprites.SheetDefinition.html">SheetDefinition</a></dt>
+    <dd></dd>
+    <dt><code>images</code> <a class="xref" href="Registries.Core.Sprites.ISheetImages.html">ISheetImages</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.Sprites.Sheet.html">Sheet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_BuildingSprites_TryGet_" data-uid="Registries.Core.Sprites.BuildingSprites.TryGet*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_BuildingSprites_TryGet_System_String_Registries_Core_Sprites_Sheet__" data-uid="Registries.Core.Sprites.BuildingSprites.TryGet(System.String,Registries.Core.Sprites.Sheet@)">
+    <span dir="auto">TryGet(string, out Sheet)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool TryGet(string key, out Sheet sheet)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>key</code> <span class="xref">string</span></dt>
+    <dd></dd>
+    <dt><code>sheet</code> <a class="xref" href="Registries.Core.Sprites.Sheet.html">Sheet</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

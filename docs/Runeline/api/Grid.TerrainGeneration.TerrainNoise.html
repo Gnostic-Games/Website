@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class TerrainNoise | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class TerrainNoise | Runeline API ">
+      
+      <meta name="description" content="Burst-compiled twin of the noise in , evaluated a whole chunk at a time across worker threads.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Grid.TerrainGeneration.TerrainNoise">
+
+
+
+  <h1 id="Grid_TerrainGeneration_TerrainNoise" data-uid="Grid.TerrainGeneration.TerrainNoise" class="text-break">
+    <span dir="auto">Class TerrainNoise</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Grid.html">Grid</a>.<a class="xref" href="Grid.TerrainGeneration.html">TerrainGeneration</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Root.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Burst-compiled twin of the noise in <a class="xref" href="Grid.TerrainGeneration.GeneralGeneration.html">GeneralGeneration</a>, evaluated a whole
+chunk at a time across worker threads.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class TerrainNoise</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">TerrainNoise</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 id="Grid_TerrainGeneration_TerrainNoise_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>This has to agree with its <a class="xref" href="Grid.TerrainGeneration.GeneralGeneration.html">GeneralGeneration</a> counterpart closely enough
+that no tile changes: chunks are generated on demand and never regenerated, so a world
+already half-explored keeps its old chunks and gets new ones from here. That is why the
+permutation and gradient tables are copied from <a class="xref" href="Grid.TerrainGeneration.GeneralGeneration.html">GeneralGeneration</a> rather
+than rebuilt, why the arithmetic below matches the managed original operation for
+operation rather than taking whatever form reads most naturally, and why the jobs are
+compiled <span class="xref">Unity.Burst.FloatMode.Strict</span> - fast-math reassociation would widen the gap
+for nothing, since the speed here comes from native code across worker threads and not
+from letting the compiler rearrange the sums.</p>
+<p>
+The two paths are still not bit-identical and cannot be made so: Burst fuses a multiply
+and an add where Mono rounds in between, and whether it does depends on the target
+architecture. The gap is ~1e-7, or ~1e-5 for the warped temperature field, which
+<code>TerrainNoiseTests</code> pins down by asserting that every tile and every placeable roll
+lands the same way through either path.
+</p>
+</div>
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Grid_TerrainGeneration_TerrainNoise_BIOME_DEFAULT" data-uid="Grid.TerrainGeneration.TerrainNoise.BIOME_DEFAULT">
+    <span dir="auto">BIOME_DEFAULT</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int BIOME_DEFAULT = -2</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_TerrainGeneration_TerrainNoise_BIOME_STARTING" data-uid="Grid.TerrainGeneration.TerrainNoise.BIOME_STARTING">
+    <span dir="auto">BIOME_STARTING</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int BIOME_STARTING = -1</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Grid_TerrainGeneration_TerrainNoise_ComputeFields_" data-uid="Grid.TerrainGeneration.TerrainNoise.ComputeFields*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_TerrainNoise_ComputeFields_Grid_Placing_Position_System_Int32_System_Int32_Unity_Collections_NativeArray_Unity_Mathematics_float4__" data-uid="Grid.TerrainGeneration.TerrainNoise.ComputeFields(Grid.Placing.Position,System.Int32,System.Int32,Unity.Collections.NativeArray{Unity.Mathematics.float4})">
+    <span dir="auto">ComputeFields(Position, int, int, NativeArray&lt;float4&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Computes the shared terrain fields, and each tile's biome, for a whole chunk.
+The caller owns the result and must dispose it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static TerrainFields ComputeFields(Position originPos, int size, int seed, NativeArray&lt;float4&gt; biomeRanges)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>originPos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>size</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>seed</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>biomeRanges</code> <span class="xref">NativeArray</span>&lt;<span class="xref">float4</span>&gt;</dt>
+    <dd><p>Each biome's temperature/difficulty window as raw noise bounds, in the same order
+as <a class="xref" href="Grid.TerrainGeneration.ChunkGenerator.html">ChunkGenerator</a>'s biome list.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.TerrainGeneration.TerrainFields.html">TerrainFields</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_TerrainGeneration_TerrainNoise_ComputePlaceableFields_" data-uid="Grid.TerrainGeneration.TerrainNoise.ComputePlaceableFields*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_TerrainNoise_ComputePlaceableFields_Grid_Placing_Position_System_Int32_System_Int32_" data-uid="Grid.TerrainGeneration.TerrainNoise.ComputePlaceableFields(Grid.Placing.Position,System.Int32,System.Int32)">
+    <span dir="auto">ComputePlaceableFields(Position, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Computes the placeable-roll noise for a whole chunk.
+The caller owns the result and must dispose it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PlaceableFields ComputePlaceableFields(Position originPos, int size, int seed)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>originPos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>size</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>seed</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.TerrainGeneration.PlaceableFields.html">PlaceableFields</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_TerrainGeneration_TerrainNoise_PeaksAndValleys_" data-uid="Grid.TerrainGeneration.TerrainNoise.PeaksAndValleys*" data-overload></a>
+
+  <h3 id="Grid_TerrainGeneration_TerrainNoise_PeaksAndValleys_System_Single_" data-uid="Grid.TerrainGeneration.TerrainNoise.PeaksAndValleys(System.Single)">
+    <span dir="auto">PeaksAndValleys(float)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Turns a <a class="xref" href="Grid.TerrainGeneration.TerrainFields.html#Grid_TerrainGeneration_TerrainFields_weirdness">weirdness</a> sample in [0, 1] into the
+peaks-and-valleys term biomes branch on, in [-1, 1]: -1 in the valleys the field
+runs through the middle of its range, +1 on either side of them.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static float PeaksAndValleys(float weirdness)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>weirdness</code> <span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

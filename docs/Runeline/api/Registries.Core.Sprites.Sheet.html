@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Sheet | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Sheet | Runeline API ">
+      
+      <meta name="description" content="A registered sprite sheet: a block of tile ids, one per cell per state. Cells are counted the way buildings count their tiles, from the bottom left of a frame, y up.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Registries.Core.Sprites.Sheet">
+
+
+
+  <h1 id="Registries_Core_Sprites_Sheet" data-uid="Registries.Core.Sprites.Sheet" class="text-break">
+    <span dir="auto">Class Sheet</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Registries</span>.<a class="xref" href="Registries.Core.html">Core</a>.<a class="xref" href="Registries.Core.Sprites.html">Sprites</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Registries.Core.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A registered sprite sheet: a block of tile ids, one per cell per state. Cells are counted
+the way buildings count their tiles, from the bottom left of a frame, y up.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class Sheet</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">Sheet</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Registries_Core_Sprites_Sheet_At_" data-uid="Registries.Core.Sprites.Sheet.At*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_At_Grid_Placing_Position_System_Int32_" data-uid="Registries.Core.Sprites.Sheet.At(Grid.Placing.Position,System.Int32)">
+    <span dir="auto">At(Position, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The id drawn at an offset from a building's origin, going by the anchor.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int At(Position offset, int state = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>offset</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>state</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_Contains_" data-uid="Registries.Core.Sprites.Sheet.Contains*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_Contains_System_Int32_" data-uid="Registries.Core.Sprites.Sheet.Contains(System.Int32)">
+    <span dir="auto">Contains(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Contains(int id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_GetAnchor_" data-uid="Registries.Core.Sprites.Sheet.GetAnchor*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_GetAnchor" data-uid="Registries.Core.Sprites.Sheet.GetAnchor">
+    <span dir="auto">GetAnchor()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The cell that sits on a building's origin, its bottom left footprint tile.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Position GetAnchor()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_GetFirstId_" data-uid="Registries.Core.Sprites.Sheet.GetFirstId*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_GetFirstId" data-uid="Registries.Core.Sprites.Sheet.GetFirstId">
+    <span dir="auto">GetFirstId()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetFirstId()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_GetHeight_" data-uid="Registries.Core.Sprites.Sheet.GetHeight*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_GetHeight" data-uid="Registries.Core.Sprites.Sheet.GetHeight">
+    <span dir="auto">GetHeight()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetHeight()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_GetIdCount_" data-uid="Registries.Core.Sprites.Sheet.GetIdCount*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_GetIdCount" data-uid="Registries.Core.Sprites.Sheet.GetIdCount">
+    <span dir="auto">GetIdCount()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetIdCount()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_GetKey_" data-uid="Registries.Core.Sprites.Sheet.GetKey*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_GetKey" data-uid="Registries.Core.Sprites.Sheet.GetKey">
+    <span dir="auto">GetKey()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetKey()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_GetStateCount_" data-uid="Registries.Core.Sprites.Sheet.GetStateCount*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_GetStateCount" data-uid="Registries.Core.Sprites.Sheet.GetStateCount">
+    <span dir="auto">GetStateCount()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetStateCount()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_GetStateName_" data-uid="Registries.Core.Sprites.Sheet.GetStateName*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_GetStateName_System_Int32_" data-uid="Registries.Core.Sprites.Sheet.GetStateName(System.Int32)">
+    <span dir="auto">GetStateName(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetStateName(int state)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>state</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_GetWidth_" data-uid="Registries.Core.Sprites.Sheet.GetWidth*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_GetWidth" data-uid="Registries.Core.Sprites.Sheet.GetWidth">
+    <span dir="auto">GetWidth()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetWidth()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_Id_" data-uid="Registries.Core.Sprites.Sheet.Id*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_Id_Grid_Placing_Position_System_Int32_" data-uid="Registries.Core.Sprites.Sheet.Id(Grid.Placing.Position,System.Int32)">
+    <span dir="auto">Id(Position, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Id(Position cell, int state = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cell</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>state</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_Id_" data-uid="Registries.Core.Sprites.Sheet.Id*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_Id_System_Int32_System_Int32_System_Int32_" data-uid="Registries.Core.Sprites.Sheet.Id(System.Int32,System.Int32,System.Int32)">
+    <span dir="auto">Id(int, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Id(int x, int y, int state = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>x</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>y</code> <span class="xref">int</span></dt>
+    <dd></dd>
+    <dt><code>state</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_Overhangs_" data-uid="Registries.Core.Sprites.Sheet.Overhangs*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_Overhangs_Grid_Placing_Position_System_Int32_" data-uid="Registries.Core.Sprites.Sheet.Overhangs(Grid.Placing.Position,System.Int32)">
+    <span dir="auto">Overhangs(Position, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Every drawn cell outside a footprint of the given size, keyed by where it sits relative
+to the building's origin. Shared, so it must not be written to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;Position, int&gt; Overhangs(Position footprint, int state = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>footprint</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>state</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>, <span class="xref">int</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_Picture_" data-uid="Registries.Core.Sprites.Sheet.Picture*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_Picture_System_Int32_" data-uid="Registries.Core.Sprites.Sheet.Picture(System.Int32)">
+    <span dir="auto">Picture(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Every drawn cell, keyed by where it sits relative to the building's origin. Shared, so it must not be written to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;Position, int&gt; Picture(int state = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>state</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>, <span class="xref">int</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_State_" data-uid="Registries.Core.Sprites.Sheet.State*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_State_System_String_" data-uid="Registries.Core.Sprites.Sheet.State(System.String)">
+    <span dir="auto">State(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int State(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Registries_Core_Sprites_Sheet_ToString_" data-uid="Registries.Core.Sprites.Sheet.ToString*" data-overload></a>
+
+  <h3 id="Registries_Core_Sprites_Sheet_ToString" data-uid="Registries.Core.Sprites.Sheet.ToString">
+    <span dir="auto">ToString()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string ToString()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

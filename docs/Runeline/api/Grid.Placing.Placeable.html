@@ -1,0 +1,1606 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Placeable | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Placeable | Runeline API ">
+      
+      <meta name="description" content="An abstract implementation of Placeable adding some things which are rather ubiquidous amongst placeables, such as position and orientation setting.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Grid.Placing.Placeable">
+
+
+
+  <h1 id="Grid_Placing_Placeable" data-uid="Grid.Placing.Placeable" class="text-break">
+    <span dir="auto">Class Placeable</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Grid.html">Grid</a>.<a class="xref" href="Grid.Placing.html">Placing</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Grid.Placing.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>An abstract implementation of Placeable adding
+some things which are rather ubiquidous amongst
+placeables, such as position and orientation setting.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class Placeable : IPlaceable, IDamageable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">Placeable</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></div>
+      <div><a class="xref" href="Grid.Placing.IDamageable.html">IDamageable</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="Buildings.Core.InventoryUsingBuilding.html">InventoryUsingBuilding</a></div>
+      <div><a class="xref" href="Buildings.Core.SimulatedBuilding.html">SimulatedBuilding</a></div>
+      <div><a class="xref" href="Buildings.Decor.html">Decor</a></div>
+      <div><a class="xref" href="Buildings.DestroyedBuilding.html">DestroyedBuilding</a></div>
+      <div><a class="xref" href="Buildings.Destroyer.html">Destroyer</a></div>
+      <div><a class="xref" href="Buildings.Impl.Generator.html">Generator</a></div>
+      <div><a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html">ModuleBuilding</a></div>
+      <div><a class="xref" href="Buildings.NaturalBarrier.html">NaturalBarrier</a></div>
+      <div><a class="xref" href="Buildings.Path.html">Path</a></div>
+      <div><a class="xref" href="Buildings.Reliquary.html">Reliquary</a></div>
+      <div><a class="xref" href="Buildings.Shipper.html">Shipper</a></div>
+      <div><a class="xref" href="Buildings.Splitter.html">Splitter</a></div>
+      <div><a class="xref" href="Buildings.Waystone.html">Waystone</a></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Grid_Placing_Placeable_burnDamagePerSecond" data-uid="Grid.Placing.Placeable.burnDamagePerSecond">
+    <span dir="auto">burnDamagePerSecond</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected float burnDamagePerSecond</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_burnTime" data-uid="Grid.Placing.Placeable.burnTime">
+    <span dir="auto">burnTime</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected float burnTime</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_DEFAULT_HEALTH" data-uid="Grid.Placing.Placeable.DEFAULT_HEALTH">
+    <span dir="auto">DEFAULT_HEALTH</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int DEFAULT_HEALTH = 100</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_defaultSpriteFacing" data-uid="Grid.Placing.Placeable.defaultSpriteFacing">
+    <span dir="auto">defaultSpriteFacing</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The direction the unrotated sprite points in</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected Orientation defaultSpriteFacing</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_facing" data-uid="Grid.Placing.Placeable.facing">
+    <span dir="auto">facing</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected Orientation facing</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_fireSpreadCounter" data-uid="Grid.Placing.Placeable.fireSpreadCounter">
+    <span dir="auto">fireSpreadCounter</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected int fireSpreadCounter</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_health" data-uid="Grid.Placing.Placeable.health">
+    <span dir="auto">health</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected float health</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_height" data-uid="Grid.Placing.Placeable.height">
+    <span dir="auto">height</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected int height</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_id" data-uid="Grid.Placing.Placeable.id">
+    <span dir="auto">id</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected string id</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_maxHealth" data-uid="Grid.Placing.Placeable.maxHealth">
+    <span dir="auto">maxHealth</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected float maxHealth</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_pollutionGeneratedTotal" data-uid="Grid.Placing.Placeable.pollutionGeneratedTotal">
+    <span dir="auto">pollutionGeneratedTotal</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected float pollutionGeneratedTotal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_pollutionPerBuilding" data-uid="Grid.Placing.Placeable.pollutionPerBuilding">
+    <span dir="auto">pollutionPerBuilding</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pollution per single unit. Should be updated for each placeable</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected float pollutionPerBuilding</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_position" data-uid="Grid.Placing.Placeable.position">
+    <span dir="auto">position</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected Position position</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Grid_Placing_Placeable_width" data-uid="Grid.Placing.Placeable.width">
+    <span dir="auto">width</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected int width</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Grid_Placing_Placeable_AfterDeserialize_" data-uid="Grid.Placing.Placeable.AfterDeserialize*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_AfterDeserialize_Newtonsoft_Json_Linq_JToken_" data-uid="Grid.Placing.Placeable.AfterDeserialize(Newtonsoft.Json.Linq.JToken)">
+    <span dir="auto">AfterDeserialize(JToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Called once the placeable has been deserialized, for reading back anything a subclass
+saved which the placeable it was deserialized into does not already know about</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void AfterDeserialize(JToken obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_Deserialize_" data-uid="Grid.Placing.Placeable.Deserialize*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_Deserialize_Grid_Placing_IPlaceable_Newtonsoft_Json_Linq_JToken_" data-uid="Grid.Placing.Placeable.Deserialize(Grid.Placing.IPlaceable,Newtonsoft.Json.Linq.JToken)">
+    <span dir="auto">Deserialize(IPlaceable, JToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IPlaceable Deserialize(IPlaceable placeable, JToken obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>placeable</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+    <dt><code>obj</code> <span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_Destroyable_" data-uid="Grid.Placing.Placeable.Destroyable*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_Destroyable" data-uid="Grid.Placing.Placeable.Destroyable">
+    <span dir="auto">Destroyable()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual bool Destroyable()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetBurnDamagePerSecond_" data-uid="Grid.Placing.Placeable.GetBurnDamagePerSecond*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetBurnDamagePerSecond" data-uid="Grid.Placing.Placeable.GetBurnDamagePerSecond">
+    <span dir="auto">GetBurnDamagePerSecond()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual float GetBurnDamagePerSecond()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetBurnTime_" data-uid="Grid.Placing.Placeable.GetBurnTime*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetBurnTime" data-uid="Grid.Placing.Placeable.GetBurnTime">
+    <span dir="auto">GetBurnTime()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>How much longer the placeable burns for, in seconds. 0 when it isn't burning.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual float GetBurnTime()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetDamageMultiplier_" data-uid="Grid.Placing.Placeable.GetDamageMultiplier*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetDamageMultiplier_Grid_Placing_DamageType_" data-uid="Grid.Placing.Placeable.GetDamageMultiplier(Grid.Placing.DamageType)">
+    <span dir="auto">GetDamageMultiplier(DamageType)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual float GetDamageMultiplier(DamageType damageType)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>damageType</code> <a class="xref" href="Grid.Placing.DamageType.html">DamageType</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetDestroyTime_" data-uid="Grid.Placing.Placeable.GetDestroyTime*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetDestroyTime" data-uid="Grid.Placing.Placeable.GetDestroyTime">
+    <span dir="auto">GetDestroyTime()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual float GetDestroyTime()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetFacing_" data-uid="Grid.Placing.Placeable.GetFacing*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetFacing" data-uid="Grid.Placing.Placeable.GetFacing">
+    <span dir="auto">GetFacing()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual Orientation GetFacing()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetHeight_" data-uid="Grid.Placing.Placeable.GetHeight*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetHeight" data-uid="Grid.Placing.Placeable.GetHeight">
+    <span dir="auto">GetHeight()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual int GetHeight()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetHp_" data-uid="Grid.Placing.Placeable.GetHp*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetHp" data-uid="Grid.Placing.Placeable.GetHp">
+    <span dir="auto">GetHp()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual float GetHp()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetID_" data-uid="Grid.Placing.Placeable.GetID*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetID" data-uid="Grid.Placing.Placeable.GetID">
+    <span dir="auto">GetID()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual string GetID()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetMaxHp_" data-uid="Grid.Placing.Placeable.GetMaxHp*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetMaxHp" data-uid="Grid.Placing.Placeable.GetMaxHp">
+    <span dir="auto">GetMaxHp()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual float GetMaxHp()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetPollution_" data-uid="Grid.Placing.Placeable.GetPollution*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetPollution" data-uid="Grid.Placing.Placeable.GetPollution">
+    <span dir="auto">GetPollution()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual float GetPollution()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetPosition_" data-uid="Grid.Placing.Placeable.GetPosition*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetPosition" data-uid="Grid.Placing.Placeable.GetPosition">
+    <span dir="auto">GetPosition()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Position represents the bottom left corner of the placeable</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual Position GetPosition()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetShape_" data-uid="Grid.Placing.Placeable.GetShape*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetShape_Grid_Placing_Orientation_" data-uid="Grid.Placing.Placeable.GetShape(Grid.Placing.Orientation)">
+    <span dir="auto">GetShape(Orientation)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual Position GetShape(Orientation facing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>facing</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetSpreadCounter_" data-uid="Grid.Placing.Placeable.GetSpreadCounter*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetSpreadCounter" data-uid="Grid.Placing.Placeable.GetSpreadCounter">
+    <span dir="auto">GetSpreadCounter()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual int GetSpreadCounter()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetTileAt_" data-uid="Grid.Placing.Placeable.GetTileAt*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetTileAt_Grid_Placing_Position_" data-uid="Grid.Placing.Placeable.GetTileAt(Grid.Placing.Position)">
+    <span dir="auto">GetTileAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract int GetTileAt(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetTransformation_" data-uid="Grid.Placing.Placeable.GetTransformation*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetTransformation" data-uid="Grid.Placing.Placeable.GetTransformation">
+    <span dir="auto">GetTransformation()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets how the building's tiles should be transformed (e.g. rotated)</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual Matrix4x4 GetTransformation()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Matrix4x4</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_GetWidth_" data-uid="Grid.Placing.Placeable.GetWidth*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_GetWidth" data-uid="Grid.Placing.Placeable.GetWidth">
+    <span dir="auto">GetWidth()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual int GetWidth()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_Heal_" data-uid="Grid.Placing.Placeable.Heal*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_Heal_System_Single_" data-uid="Grid.Placing.Placeable.Heal(System.Single)">
+    <span dir="auto">Heal(float)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void Heal(float healAmount)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>healAmount</code> <span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_Move_" data-uid="Grid.Placing.Placeable.Move*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_Move_Grid_Placing_Position_Grid_Placing_Orientation_" data-uid="Grid.Placing.Placeable.Move(Grid.Placing.Position,Grid.Placing.Orientation)">
+    <span dir="auto">Move(Position, Orientation)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void Move(Position to, Orientation facing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>to</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>facing</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_Place_" data-uid="Grid.Placing.Placeable.Place*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_Place_Grid_Placing_Position_Grid_Placing_Orientation_" data-uid="Grid.Placing.Placeable.Place(Grid.Placing.Position,Grid.Placing.Orientation)">
+    <span dir="auto">Place(Position, Orientation)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void Place(Position at, Orientation facing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>facing</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_RefreshPowerDraw_" data-uid="Grid.Placing.Placeable.RefreshPowerDraw*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_RefreshPowerDraw" data-uid="Grid.Placing.Placeable.RefreshPowerDraw">
+    <span dir="auto">RefreshPowerDraw()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RefreshPowerDraw()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_Remove_" data-uid="Grid.Placing.Placeable.Remove*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_Remove" data-uid="Grid.Placing.Placeable.Remove">
+    <span dir="auto">Remove()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void Remove()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_Serialize_" data-uid="Grid.Placing.Placeable.Serialize*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_Serialize" data-uid="Grid.Placing.Placeable.Serialize">
+    <span dir="auto">Serialize()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual JToken Serialize()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_SetBurnDamagePerSecond_" data-uid="Grid.Placing.Placeable.SetBurnDamagePerSecond*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_SetBurnDamagePerSecond_System_Single_" data-uid="Grid.Placing.Placeable.SetBurnDamagePerSecond(System.Single)">
+    <span dir="auto">SetBurnDamagePerSecond(float)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void SetBurnDamagePerSecond(float damagePerSecond)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>damagePerSecond</code> <span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_SetBurnTime_" data-uid="Grid.Placing.Placeable.SetBurnTime*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_SetBurnTime_System_Single_" data-uid="Grid.Placing.Placeable.SetBurnTime(System.Single)">
+    <span dir="auto">SetBurnTime(float)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void SetBurnTime(float time)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>time</code> <span class="xref">float</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_SetSpreadCounter_" data-uid="Grid.Placing.Placeable.SetSpreadCounter*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_SetSpreadCounter_System_Int32_" data-uid="Grid.Placing.Placeable.SetSpreadCounter(System.Int32)">
+    <span dir="auto">SetSpreadCounter(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void SetSpreadCounter(int counter)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>counter</code> <span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_ShouldDrawPower_" data-uid="Grid.Placing.Placeable.ShouldDrawPower*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_ShouldDrawPower" data-uid="Grid.Placing.Placeable.ShouldDrawPower">
+    <span dir="auto">ShouldDrawPower()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Whether this placeable should currently be charging its power usage. Call
+<a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_RefreshPowerDraw">RefreshPowerDraw()</a> whenever the answer may have changed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual bool ShouldDrawPower()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Grid_Placing_Placeable_TakeDamage_" data-uid="Grid.Placing.Placeable.TakeDamage*" data-overload></a>
+
+  <h3 id="Grid_Placing_Placeable_TakeDamage_System_Single_Grid_Placing_DamageType_System_Boolean_" data-uid="Grid.Placing.Placeable.TakeDamage(System.Single,Grid.Placing.DamageType,System.Boolean)">
+    <span dir="auto">TakeDamage(float, DamageType, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void TakeDamage(float damageAmount, DamageType damageType, bool isEffect)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>damageAmount</code> <span class="xref">float</span></dt>
+    <dd></dd>
+    <dt><code>damageType</code> <a class="xref" href="Grid.Placing.DamageType.html">DamageType</a></dt>
+    <dd></dd>
+    <dt><code>isEffect</code> <span class="xref">bool</span></dt>
+    <dd><p>damage is dealt by an effect rather than a direct hit</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="Grid_Placing_Placeable_Die" data-uid="Grid.Placing.Placeable.Die">
+    <span dir="auto">Die</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Invoked when any placeable's health reaches 0</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static event Action&lt;IPlaceable&gt;? Die</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Action</span>&lt;<a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

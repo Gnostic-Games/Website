@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AssemblerController | Runeline API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AssemblerController | Runeline API ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Runeline">
+            Runeline
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Buildings.Impl.AssemblerController">
+
+
+
+  <h1 id="Buildings_Impl_AssemblerController" data-uid="Buildings.Impl.AssemblerController" class="text-break">
+    <span dir="auto">Class AssemblerController</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="Buildings.html">Buildings</a>.<a class="xref" href="Buildings.Impl.html">Impl</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Buildings.Impl.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class AssemblerController : InventoryUsingBuilding, IPlaceable, IDamageable, IUsesInventory, IInteractable, INeighborly, IUnrotatable, IHasOverhang, IBlueprintConfigurable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><a class="xref" href="Grid.Placing.Placeable.html">Placeable</a></div>
+      <div><a class="xref" href="Buildings.Core.InventoryUsingBuilding.html">InventoryUsingBuilding</a></div>
+      <div><span class="xref">AssemblerController</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></div>
+      <div><a class="xref" href="Grid.Placing.IDamageable.html">IDamageable</a></div>
+      <div><a class="xref" href="Buildings.Core.IUsesInventory.html">IUsesInventory</a></div>
+      <div><a class="xref" href="Buildings.Core.IInteractable.html">IInteractable</a></div>
+      <div><a class="xref" href="Buildings.Core.INeighborly.html">INeighborly</a></div>
+      <div><a class="xref" href="Buildings.Core.IUnrotatable.html">IUnrotatable</a></div>
+      <div><a class="xref" href="Buildings.Core.IHasOverhang.html">IHasOverhang</a></div>
+      <div><a class="xref" href="Buildings.Core.IBlueprintConfigurable.html">IBlueprintConfigurable</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist derived">
+    <dt>Derived</dt>
+    <dd>
+      <div><a class="xref" href="Buildings.Impl.CheapCore.html">CheapCore</a></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="Buildings.Core.InventoryUsingBuilding.html#Buildings_Core_InventoryUsingBuilding_ReceiveInventoryMethods_System_Action_Resources_Core_IResource__System_Func_Resources_Core_IResource_System_Single_System_Boolean__System_Func_Resources_Core_IResource_System_Single__">InventoryUsingBuilding.ReceiveInventoryMethods(Action&lt;IResource&gt;, Func&lt;IResource, float, bool&gt;, Func&lt;IResource, float&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Core.InventoryUsingBuilding.html#Buildings_Core_InventoryUsingBuilding_AddItem_Resources_Core_IResource_">InventoryUsingBuilding.AddItem(IResource)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Core.InventoryUsingBuilding.html#Buildings_Core_InventoryUsingBuilding_RemoveItem_Resources_Core_IResource_System_Single_">InventoryUsingBuilding.RemoveItem(IResource, float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Buildings.Core.InventoryUsingBuilding.html#Buildings_Core_InventoryUsingBuilding_ItemCount_Resources_Core_IResource_">InventoryUsingBuilding.ItemCount(IResource)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_position">Placeable.position</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_facing">Placeable.facing</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_defaultSpriteFacing">Placeable.defaultSpriteFacing</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_width">Placeable.width</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_height">Placeable.height</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_pollutionGeneratedTotal">Placeable.pollutionGeneratedTotal</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_DEFAULT_HEALTH">Placeable.DEFAULT_HEALTH</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Die">Placeable.Die</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_maxHealth">Placeable.maxHealth</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_health">Placeable.health</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_burnTime">Placeable.burnTime</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_burnDamagePerSecond">Placeable.burnDamagePerSecond</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_fireSpreadCounter">Placeable.fireSpreadCounter</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_pollutionPerBuilding">Placeable.pollutionPerBuilding</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_id">Placeable.id</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetPosition">Placeable.GetPosition()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetFacing">Placeable.GetFacing()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Move_Grid_Placing_Position_Grid_Placing_Orientation_">Placeable.Move(Position, Orientation)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_RefreshPowerDraw">Placeable.RefreshPowerDraw()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetWidth">Placeable.GetWidth()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetHeight">Placeable.GetHeight()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetShape_Grid_Placing_Orientation_">Placeable.GetShape(Orientation)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetID">Placeable.GetID()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetBurnTime">Placeable.GetBurnTime()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetBurnTime_System_Single_">Placeable.SetBurnTime(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetBurnDamagePerSecond">Placeable.GetBurnDamagePerSecond()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetBurnDamagePerSecond_System_Single_">Placeable.SetBurnDamagePerSecond(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetSpreadCounter">Placeable.GetSpreadCounter()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_SetSpreadCounter_System_Int32_">Placeable.SetSpreadCounter(int)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Deserialize_Grid_Placing_IPlaceable_Newtonsoft_Json_Linq_JToken_">Placeable.Deserialize(IPlaceable, JToken)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetTransformation">Placeable.GetTransformation()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Heal_System_Single_">Placeable.Heal(float)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_TakeDamage_System_Single_Grid_Placing_DamageType_System_Boolean_">Placeable.TakeDamage(float, DamageType, bool)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetDamageMultiplier_Grid_Placing_DamageType_">Placeable.GetDamageMultiplier(DamageType)</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetHp">Placeable.GetHp()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetMaxHp">Placeable.GetMaxHp()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetDestroyTime">Placeable.GetDestroyTime()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_GetPollution">Placeable.GetPollution()</a>
+    </div>
+    <div>
+      <a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_Destroyable">Placeable.Destroyable()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Buildings_Impl_AssemblerController__ctor_" data-uid="Buildings.Impl.AssemblerController.#ctor*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController__ctor" data-uid="Buildings.Impl.AssemblerController.#ctor">
+    <span dir="auto">AssemblerController()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AssemblerController()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController__ctor_" data-uid="Buildings.Impl.AssemblerController.#ctor*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController__ctor_Assembler_VM_Core_VM_" data-uid="Buildings.Impl.AssemblerController.#ctor(Assembler.VM.Core.VM)">
+    <span dir="auto">AssemblerController(VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AssemblerController(VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_autosavedCode" data-uid="Buildings.Impl.AssemblerController.autosavedCode">
+    <span dir="auto">autosavedCode</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string autosavedCode</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_code" data-uid="Buildings.Impl.AssemblerController.code">
+    <span dir="auto">code</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string code</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_codeFilename" data-uid="Buildings.Impl.AssemblerController.codeFilename">
+    <span dir="auto">codeFilename</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>sometimes code is saved in a file</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string codeFilename</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_codeWorks" data-uid="Buildings.Impl.AssemblerController.codeWorks">
+    <span dir="auto">codeWorks</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool codeWorks</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Buildings_Impl_AssemblerController_codeSpace_" data-uid="Buildings.Impl.AssemblerController.codeSpace*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_codeSpace" data-uid="Buildings.Impl.AssemblerController.codeSpace">
+    <span dir="auto">codeSpace</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>i.e. max number of lines. Derived from the installed modules rather than
+accumulated, so that it can't drift out of sync with them: the module
+network is torn down and rebuilt wholesale whenever it changes shape
+(see ModuleBuilding.Remove), and every one of those load/unload pairs
+would otherwise have to be accounted for by hand</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int codeSpace { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Buildings_Impl_AssemblerController_AfterDeserialize_" data-uid="Buildings.Impl.AssemblerController.AfterDeserialize*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_AfterDeserialize_Newtonsoft_Json_Linq_JToken_" data-uid="Buildings.Impl.AssemblerController.AfterDeserialize(Newtonsoft.Json.Linq.JToken)">
+    <span dir="auto">AfterDeserialize(JToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Called once the placeable has been deserialized, for reading back anything a subclass
+saved which the placeable it was deserialized into does not already know about</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void AfterDeserialize(JToken obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_ApplyBlueprintConfig_" data-uid="Buildings.Impl.AssemblerController.ApplyBlueprintConfig*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_ApplyBlueprintConfig_Newtonsoft_Json_Linq_JToken_" data-uid="Buildings.Impl.AssemblerController.ApplyBlueprintConfig(Newtonsoft.Json.Linq.JToken)">
+    <span dir="auto">ApplyBlueprintConfig(JToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Takes in config generated from GetBlueprintConfig and applies it to the current placeable</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ApplyBlueprintConfig(JToken config)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>config</code> <span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_BuiltinModules_" data-uid="Buildings.Impl.AssemblerController.BuiltinModules*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_BuiltinModules" data-uid="Buildings.Impl.AssemblerController.BuiltinModules">
+    <span dir="auto">BuiltinModules()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual IModule[] BuiltinModules()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Modules.IModule.html">IModule</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_CoreModules_" data-uid="Buildings.Impl.AssemblerController.CoreModules*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_CoreModules" data-uid="Buildings.Impl.AssemblerController.CoreModules">
+    <span dir="auto">CoreModules()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The modules every core of this kind has built in.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IModule[] CoreModules()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Modules.IModule.html">IModule</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_Deserialize_" data-uid="Buildings.Impl.AssemblerController.Deserialize*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_Deserialize_Newtonsoft_Json_Linq_JToken_" data-uid="Buildings.Impl.AssemblerController.Deserialize(Newtonsoft.Json.Linq.JToken)">
+    <span dir="auto">Deserialize(JToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AssemblerController Deserialize(JToken obj)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obj</code> <span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Buildings.Impl.AssemblerController.html">AssemblerController</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_DeserializeCore_" data-uid="Buildings.Impl.AssemblerController.DeserializeCore*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_DeserializeCore_Newtonsoft_Json_Linq_JObject_Buildings_Impl_AssemblerController_" data-uid="Buildings.Impl.AssemblerController.DeserializeCore(Newtonsoft.Json.Linq.JObject,Buildings.Impl.AssemblerController)">
+    <span dir="auto">DeserializeCore(JObject, AssemblerController)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected static AssemblerController DeserializeCore(JObject oobj, AssemblerController deserialized)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>oobj</code> <span class="xref">JObject</span></dt>
+    <dd></dd>
+    <dt><code>deserialized</code> <a class="xref" href="Buildings.Impl.AssemblerController.html">AssemblerController</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Buildings.Impl.AssemblerController.html">AssemblerController</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetAdjacentModules_" data-uid="Buildings.Impl.AssemblerController.GetAdjacentModules*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetAdjacentModules" data-uid="Buildings.Impl.AssemblerController.GetAdjacentModules">
+    <span dir="auto">GetAdjacentModules()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;ModuleBuilding&gt; GetAdjacentModules()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">IReadOnlyList</span>&lt;<a class="xref" href="Buildings.Impl.Modules.ModuleBuilding.html">ModuleBuilding</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetBlueprintConfig_" data-uid="Buildings.Impl.AssemblerController.GetBlueprintConfig*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetBlueprintConfig" data-uid="Buildings.Impl.AssemblerController.GetBlueprintConfig">
+    <span dir="auto">GetBlueprintConfig()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns what to store, or null if nothing to store</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public JToken? GetBlueprintConfig()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetCodeError_" data-uid="Buildings.Impl.AssemblerController.GetCodeError*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetCodeError" data-uid="Buildings.Impl.AssemblerController.GetCodeError">
+    <span dir="auto">GetCodeError()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Why the machine's code does not compile, or null if it does. Worth knowing even when
+nobody asked for a compile: connecting or disconnecting a module reloads the code, and
+so can break it - or fix it - without the player having touched anything.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? GetCodeError()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetDefaultCodeSpace_" data-uid="Buildings.Impl.AssemblerController.GetDefaultCodeSpace*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetDefaultCodeSpace" data-uid="Buildings.Impl.AssemblerController.GetDefaultCodeSpace">
+    <span dir="auto">GetDefaultCodeSpace()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual int GetDefaultCodeSpace()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetOpcodes_" data-uid="Buildings.Impl.AssemblerController.GetOpcodes*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetOpcodes" data-uid="Buildings.Impl.AssemblerController.GetOpcodes">
+    <span dir="auto">GetOpcodes()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; GetOpcodes()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">List</span>&lt;<span class="xref">string</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetOperationArgumentTypes_" data-uid="Buildings.Impl.AssemblerController.GetOperationArgumentTypes*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetOperationArgumentTypes_System_String_" data-uid="Buildings.Impl.AssemblerController.GetOperationArgumentTypes(System.String)">
+    <span dir="auto">GetOperationArgumentTypes(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Operation.Arguments.Type[] GetOperationArgumentTypes(string opcode)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>opcode</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.Operation.Arguments.Type.html">Type</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetOperationCategory_" data-uid="Buildings.Impl.AssemblerController.GetOperationCategory*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetOperationCategory_System_String_" data-uid="Buildings.Impl.AssemblerController.GetOperationCategory(System.String)">
+    <span dir="auto">GetOperationCategory(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string GetOperationCategory(string opcode)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>opcode</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetOverhangs_" data-uid="Buildings.Impl.AssemblerController.GetOverhangs*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetOverhangs" data-uid="Buildings.Impl.AssemblerController.GetOverhangs">
+    <span dir="auto">GetOverhangs()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;Position, int&gt; GetOverhangs()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Dictionary</span>&lt;<a class="xref" href="Grid.Placing.Position.html">Position</a>, <span class="xref">int</span>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetPC_" data-uid="Buildings.Impl.AssemblerController.GetPC*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetPC" data-uid="Buildings.Impl.AssemblerController.GetPC">
+    <span dir="auto">GetPC()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int GetPC()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetRegister_" data-uid="Buildings.Impl.AssemblerController.GetRegister*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetRegister_System_String_" data-uid="Buildings.Impl.AssemblerController.GetRegister(System.String)">
+    <span dir="auto">GetRegister(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Register? GetRegister(string id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.Register.html">Register</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetRegisters_" data-uid="Buildings.Impl.AssemblerController.GetRegisters*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetRegisters" data-uid="Buildings.Impl.AssemblerController.GetRegisters">
+    <span dir="auto">GetRegisters()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;(string, int)&gt; GetRegisters()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">List</span>&lt;(<span class="xref">string</span>, <span class="xref">int</span>)&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetSheet_" data-uid="Buildings.Impl.AssemblerController.GetSheet*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetSheet" data-uid="Buildings.Impl.AssemblerController.GetSheet">
+    <span dir="auto">GetSheet()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual Sheet GetSheet()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Registries.Core.Sprites.Sheet.html">Sheet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetSlot_" data-uid="Buildings.Impl.AssemblerController.GetSlot*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetSlot_System_String_" data-uid="Buildings.Impl.AssemblerController.GetSlot(System.String)">
+    <span dir="auto">GetSlot(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Storage? GetSlot(string slot)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>slot</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Assembler.VM.Core.Storage.html">Storage</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetSlots_" data-uid="Buildings.Impl.AssemblerController.GetSlots*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetSlots" data-uid="Buildings.Impl.AssemblerController.GetSlots">
+    <span dir="auto">GetSlots()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;(string, IResource?)&gt; GetSlots()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">List</span>&lt;(<span class="xref">string</span>, <span class="xref">IResource</span>)&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetTileAt_" data-uid="Buildings.Impl.AssemblerController.GetTileAt*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetTileAt_Grid_Placing_Position_" data-uid="Buildings.Impl.AssemblerController.GetTileAt(Grid.Placing.Position)">
+    <span dir="auto">GetTileAt(Position)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override int GetTileAt(Position pos)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pos</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_GetWarning_" data-uid="Buildings.Impl.AssemblerController.GetWarning*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_GetWarning" data-uid="Buildings.Impl.AssemblerController.GetWarning">
+    <span dir="auto">GetWarning()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? GetWarning()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_Interact_" data-uid="Buildings.Impl.AssemblerController.Interact*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_Interact" data-uid="Buildings.Impl.AssemblerController.Interact">
+    <span dir="auto">Interact()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Interact()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_IsOn_" data-uid="Buildings.Impl.AssemblerController.IsOn*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_IsOn" data-uid="Buildings.Impl.AssemblerController.IsOn">
+    <span dir="auto">IsOn()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsOn()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_IsUsingVM_" data-uid="Buildings.Impl.AssemblerController.IsUsingVM*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_IsUsingVM_Assembler_VM_Core_VM_" data-uid="Buildings.Impl.AssemblerController.IsUsingVM(Assembler.VM.Core.VM)">
+    <span dir="auto">IsUsingVM(VM)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsUsingVM(VM vm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_LoadCode_" data-uid="Buildings.Impl.AssemblerController.LoadCode*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_LoadCode_System_String_" data-uid="Buildings.Impl.AssemblerController.LoadCode(System.String)">
+    <span dir="auto">LoadCode(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LoadCode(string program)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>program</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_LoadCodeNoCatching_" data-uid="Buildings.Impl.AssemblerController.LoadCodeNoCatching*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_LoadCodeNoCatching_System_String_" data-uid="Buildings.Impl.AssemblerController.LoadCodeNoCatching(System.String)">
+    <span dir="auto">LoadCodeNoCatching(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void LoadCodeNoCatching(string program)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>program</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_LoadModule_" data-uid="Buildings.Impl.AssemblerController.LoadModule*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_LoadModule_Assembler_VM_Modules_IModule_" data-uid="Buildings.Impl.AssemblerController.LoadModule(Assembler.VM.Modules.IModule)">
+    <span dir="auto">LoadModule(IModule)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool LoadModule(IModule module)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>module</code> <a class="xref" href="Assembler.VM.Modules.IModule.html">IModule</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_NeighborChanged_" data-uid="Buildings.Impl.AssemblerController.NeighborChanged*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_NeighborChanged_Grid_Placing_Position_Grid_Placing_IPlaceable_" data-uid="Buildings.Impl.AssemblerController.NeighborChanged(Grid.Placing.Position,Grid.Placing.IPlaceable)">
+    <span dir="auto">NeighborChanged(Position, IPlaceable?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>This function will be called by the ChunkHandler when a
+placable is added/removed next to this object</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void NeighborChanged(Position at, IPlaceable? newNeighbor)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd><p>The position of the change</p>
+</dd>
+    <dt><code>newNeighbor</code> <a class="xref" href="Grid.Placing.IPlaceable.html">IPlaceable</a></dt>
+    <dd><p>The new neighbor, or null if the old one was removed</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_NextFreeRegisterNameWithPrefix_" data-uid="Buildings.Impl.AssemblerController.NextFreeRegisterNameWithPrefix*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_NextFreeRegisterNameWithPrefix_System_String_" data-uid="Buildings.Impl.AssemblerController.NextFreeRegisterNameWithPrefix(System.String)">
+    <span dir="auto">NextFreeRegisterNameWithPrefix(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string NextFreeRegisterNameWithPrefix(string prefix)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>prefix</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_NextFreeSlotNameWithPrefix_" data-uid="Buildings.Impl.AssemblerController.NextFreeSlotNameWithPrefix*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_NextFreeSlotNameWithPrefix_System_String_" data-uid="Buildings.Impl.AssemblerController.NextFreeSlotNameWithPrefix(System.String)">
+    <span dir="auto">NextFreeSlotNameWithPrefix(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string NextFreeSlotNameWithPrefix(string prefix)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>prefix</code> <span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">string</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_Place_" data-uid="Buildings.Impl.AssemblerController.Place*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_Place_Grid_Placing_Position_Grid_Placing_Orientation_" data-uid="Buildings.Impl.AssemblerController.Place(Grid.Placing.Position,Grid.Placing.Orientation)">
+    <span dir="auto">Place(Position, Orientation)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Place(Position at, Orientation facing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>at</code> <a class="xref" href="Grid.Placing.Position.html">Position</a></dt>
+    <dd></dd>
+    <dt><code>facing</code> <a class="xref" href="Grid.Placing.Orientation.html">Orientation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_RefreshRegisters_" data-uid="Buildings.Impl.AssemblerController.RefreshRegisters*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_RefreshRegisters" data-uid="Buildings.Impl.AssemblerController.RefreshRegisters">
+    <span dir="auto">RefreshRegisters()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RefreshRegisters()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_RefreshSlots_" data-uid="Buildings.Impl.AssemblerController.RefreshSlots*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_RefreshSlots" data-uid="Buildings.Impl.AssemblerController.RefreshSlots">
+    <span dir="auto">RefreshSlots()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RefreshSlots()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_ReloadCode_" data-uid="Buildings.Impl.AssemblerController.ReloadCode*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_ReloadCode" data-uid="Buildings.Impl.AssemblerController.ReloadCode">
+    <span dir="auto">ReloadCode()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ReloadCode()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_Remove_" data-uid="Buildings.Impl.AssemblerController.Remove*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_Remove" data-uid="Buildings.Impl.AssemblerController.Remove">
+    <span dir="auto">Remove()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Remove()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_Serialize_" data-uid="Buildings.Impl.AssemblerController.Serialize*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_Serialize" data-uid="Buildings.Impl.AssemblerController.Serialize">
+    <span dir="auto">Serialize()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override JToken Serialize()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">JToken</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_SetOn_" data-uid="Buildings.Impl.AssemblerController.SetOn*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_SetOn_System_Boolean_" data-uid="Buildings.Impl.AssemblerController.SetOn(System.Boolean)">
+    <span dir="auto">SetOn(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Switches the machine on or off. While off it does not run, and neither it nor its
+modules draw power; switching it back on resumes the operation it was partway through.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetOn(bool on)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>on</code> <span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_ShouldDrawPower_" data-uid="Buildings.Impl.AssemblerController.ShouldDrawPower*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_ShouldDrawPower" data-uid="Buildings.Impl.AssemblerController.ShouldDrawPower">
+    <span dir="auto">ShouldDrawPower()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Whether this placeable should currently be charging its power usage. Call
+<a class="xref" href="Grid.Placing.Placeable.html#Grid_Placing_Placeable_RefreshPowerDraw">RefreshPowerDraw()</a> whenever the answer may have changed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override bool ShouldDrawPower()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Buildings_Impl_AssemblerController_UnloadModule_" data-uid="Buildings.Impl.AssemblerController.UnloadModule*" data-overload></a>
+
+  <h3 id="Buildings_Impl_AssemblerController_UnloadModule_Assembler_VM_Modules_IModule_" data-uid="Buildings.Impl.AssemblerController.UnloadModule(Assembler.VM.Modules.IModule)">
+    <span dir="auto">UnloadModule(IModule)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool UnloadModule(IModule module)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>module</code> <a class="xref" href="Assembler.VM.Modules.IModule.html">IModule</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">bool</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_OnCool" data-uid="Buildings.Impl.AssemblerController.OnCool">
+    <span dir="auto">OnCool</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event Action? OnCool</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Action</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_OnInteract" data-uid="Buildings.Impl.AssemblerController.OnInteract">
+    <span dir="auto">OnInteract</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static event AssemblerController.OnInteractHandler? OnInteract</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Buildings.Impl.AssemblerController.html">AssemblerController</a>.<a class="xref" href="Buildings.Impl.AssemblerController.OnInteractHandler.html">OnInteractHandler</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_OnRemove" data-uid="Buildings.Impl.AssemblerController.OnRemove">
+    <span dir="auto">OnRemove</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event Action? OnRemove</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Action</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_OnStep" data-uid="Buildings.Impl.AssemblerController.OnStep">
+    <span dir="auto">OnStep</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event Action? OnStep</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Action</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="Buildings_Impl_AssemblerController_OnSwitched" data-uid="Buildings.Impl.AssemblerController.OnSwitched">
+    <span dir="auto">OnSwitched</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event Action? OnSwitched</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Action</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
