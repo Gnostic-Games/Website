@@ -164,8 +164,9 @@ exposed neighboring buildings.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Buildings.FogCondensing.html">FogCondensing</a></dt>
-      <dd><p>What transmuting an exposed building does: each condensing glass it holds is used up, and
-where there is enough fog jungle around, clears some of it and leaves a fallen cloud nearby.</p>
+      <dd><p>What transmuting an exposed building does: for each condensing glass it holds, where there is
+enough fog jungle around and room nearby, clears some fog and leaves a fallen cloud, using up
+the glass. Glass that makes no cloud is left in place.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -247,6 +248,15 @@ tiles around it, so a canopy never keeps anything from being built beneath it.</
     <dl class="jumplist">
       <dt><a class="xref" href="Buildings.WoodenPallet.html">WoodenPallet</a></dt>
       <dd></dd>
+    </dl>
+    <h3 id="interfaces">
+Interfaces
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Buildings.IWalkable.html">IWalkable</a></dt>
+      <dd><p>Denotes a placeable which enemies may path through. By default, any tile
+holding a placeable is unwalkable</p>
+</dd>
     </dl>
     <h3 id="delegates">
 Delegates

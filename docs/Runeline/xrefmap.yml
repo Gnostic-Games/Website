@@ -358,24 +358,24 @@ references:
   commentId: T:Assembler.VM.Core.Operation
   fullName: Assembler.VM.Core.Operation
   nameWithType: Operation
-- uid: Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM})
-  name: Operation(string, int, Arguments, VM, Action<Arguments, VM>)
-  href: api/Assembler.VM.Core.Operation.html#Assembler_VM_Core_Operation__ctor_System_String_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__
-  commentId: M:Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM})
-  name.vb: New(String, Integer, Arguments, VM, Action(Of Arguments, VM))
-  fullName: Assembler.VM.Core.Operation.Operation(string, int, Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM, System.Action<Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM>)
-  fullName.vb: Assembler.VM.Core.Operation.New(String, Integer, Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM, System.Action(Of Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM))
-  nameWithType: Operation.Operation(string, int, Operation.Arguments, VM, Action<Operation.Arguments, VM>)
-  nameWithType.vb: Operation.New(String, Integer, Operation.Arguments, VM, Action(Of Operation.Arguments, VM))
-- uid: Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM})
-  name: Operation(string, int, int, Arguments, VM, Action<Arguments, VM>)
-  href: api/Assembler.VM.Core.Operation.html#Assembler_VM_Core_Operation__ctor_System_String_System_Int32_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__
-  commentId: M:Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM})
-  name.vb: New(String, Integer, Integer, Arguments, VM, Action(Of Arguments, VM))
-  fullName: Assembler.VM.Core.Operation.Operation(string, int, int, Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM, System.Action<Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM>)
-  fullName.vb: Assembler.VM.Core.Operation.New(String, Integer, Integer, Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM, System.Action(Of Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM))
-  nameWithType: Operation.Operation(string, int, int, Operation.Arguments, VM, Action<Operation.Arguments, VM>)
-  nameWithType.vb: Operation.New(String, Integer, Integer, Operation.Arguments, VM, Action(Of Operation.Arguments, VM))
+- uid: Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM},System.Func{Assembler.VM.Core.Operation.Arguments,System.Nullable{Assembler.VM.Core.WorkArea}})
+  name: Operation(string, int, Arguments, VM, Action<Arguments, VM>, Func<Arguments, WorkArea?>?)
+  href: api/Assembler.VM.Core.Operation.html#Assembler_VM_Core_Operation__ctor_System_String_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__System_Func_Assembler_VM_Core_Operation_Arguments_System_Nullable_Assembler_VM_Core_WorkArea___
+  commentId: M:Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM},System.Func{Assembler.VM.Core.Operation.Arguments,System.Nullable{Assembler.VM.Core.WorkArea}})
+  name.vb: New(String, Integer, Arguments, VM, Action(Of Arguments, VM), Func(Of Arguments, WorkArea?))
+  fullName: Assembler.VM.Core.Operation.Operation(string, int, Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM, System.Action<Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM>, System.Func<Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.WorkArea?>?)
+  fullName.vb: Assembler.VM.Core.Operation.New(String, Integer, Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM, System.Action(Of Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM), System.Func(Of Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.WorkArea?))
+  nameWithType: Operation.Operation(string, int, Operation.Arguments, VM, Action<Operation.Arguments, VM>, Func<Operation.Arguments, WorkArea?>?)
+  nameWithType.vb: Operation.New(String, Integer, Operation.Arguments, VM, Action(Of Operation.Arguments, VM), Func(Of Operation.Arguments, WorkArea?))
+- uid: Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM},System.Func{Assembler.VM.Core.Operation.Arguments,System.Nullable{Assembler.VM.Core.WorkArea}})
+  name: Operation(string, int, int, Arguments, VM, Action<Arguments, VM>, Func<Arguments, WorkArea?>?)
+  href: api/Assembler.VM.Core.Operation.html#Assembler_VM_Core_Operation__ctor_System_String_System_Int32_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__System_Func_Assembler_VM_Core_Operation_Arguments_System_Nullable_Assembler_VM_Core_WorkArea___
+  commentId: M:Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM},System.Func{Assembler.VM.Core.Operation.Arguments,System.Nullable{Assembler.VM.Core.WorkArea}})
+  name.vb: New(String, Integer, Integer, Arguments, VM, Action(Of Arguments, VM), Func(Of Arguments, WorkArea?))
+  fullName: Assembler.VM.Core.Operation.Operation(string, int, int, Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM, System.Action<Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM>, System.Func<Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.WorkArea?>?)
+  fullName.vb: Assembler.VM.Core.Operation.New(String, Integer, Integer, Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM, System.Action(Of Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.VM), System.Func(Of Assembler.VM.Core.Operation.Arguments, Assembler.VM.Core.WorkArea?))
+  nameWithType: Operation.Operation(string, int, int, Operation.Arguments, VM, Action<Operation.Arguments, VM>, Func<Operation.Arguments, WorkArea?>?)
+  nameWithType.vb: Operation.New(String, Integer, Integer, Operation.Arguments, VM, Action(Of Operation.Arguments, VM), Func(Of Operation.Arguments, WorkArea?))
 - uid: Assembler.VM.Core.Operation.#ctor*
   name: Operation
   href: api/Assembler.VM.Core.Operation.html#Assembler_VM_Core_Operation__ctor_
@@ -591,6 +591,12 @@ references:
   commentId: F:Assembler.VM.Core.Operation.executionTime
   fullName: Assembler.VM.Core.Operation.executionTime
   nameWithType: Operation.executionTime
+- uid: Assembler.VM.Core.Operation.findWorkArea
+  name: findWorkArea
+  href: api/Assembler.VM.Core.Operation.html#Assembler_VM_Core_Operation_findWorkArea
+  commentId: F:Assembler.VM.Core.Operation.findWorkArea
+  fullName: Assembler.VM.Core.Operation.findWorkArea
+  nameWithType: Operation.findWorkArea
 - uid: Assembler.VM.Core.Operation.opcode
   name: opcode
   href: api/Assembler.VM.Core.Operation.html#Assembler_VM_Core_Operation_opcode
@@ -778,15 +784,15 @@ references:
   commentId: T:Assembler.VM.Core.Storage
   fullName: Assembler.VM.Core.Storage
   nameWithType: Storage
-- uid: Assembler.VM.Core.Storage.#ctor(System.String)
-  name: Storage(string)
-  href: api/Assembler.VM.Core.Storage.html#Assembler_VM_Core_Storage__ctor_System_String_
-  commentId: M:Assembler.VM.Core.Storage.#ctor(System.String)
-  name.vb: New(String)
-  fullName: Assembler.VM.Core.Storage.Storage(string)
-  fullName.vb: Assembler.VM.Core.Storage.New(String)
-  nameWithType: Storage.Storage(string)
-  nameWithType.vb: Storage.New(String)
+- uid: Assembler.VM.Core.Storage.#ctor(System.String,System.Boolean)
+  name: Storage(string, bool)
+  href: api/Assembler.VM.Core.Storage.html#Assembler_VM_Core_Storage__ctor_System_String_System_Boolean_
+  commentId: M:Assembler.VM.Core.Storage.#ctor(System.String,System.Boolean)
+  name.vb: New(String, Boolean)
+  fullName: Assembler.VM.Core.Storage.Storage(string, bool)
+  fullName.vb: Assembler.VM.Core.Storage.New(String, Boolean)
+  nameWithType: Storage.Storage(string, bool)
+  nameWithType.vb: Storage.New(String, Boolean)
 - uid: Assembler.VM.Core.Storage.#ctor*
   name: Storage
   href: api/Assembler.VM.Core.Storage.html#Assembler_VM_Core_Storage__ctor_
@@ -1227,6 +1233,19 @@ references:
   isSpec: "True"
   fullName: Assembler.VM.Core.VM.NextOpArgs
   nameWithType: VM.NextOpArgs
+- uid: Assembler.VM.Core.VM.NextOpDuration
+  name: NextOpDuration()
+  href: api/Assembler.VM.Core.VM.html#Assembler_VM_Core_VM_NextOpDuration
+  commentId: M:Assembler.VM.Core.VM.NextOpDuration
+  fullName: Assembler.VM.Core.VM.NextOpDuration()
+  nameWithType: VM.NextOpDuration()
+- uid: Assembler.VM.Core.VM.NextOpDuration*
+  name: NextOpDuration
+  href: api/Assembler.VM.Core.VM.html#Assembler_VM_Core_VM_NextOpDuration_
+  commentId: Overload:Assembler.VM.Core.VM.NextOpDuration
+  isSpec: "True"
+  fullName: Assembler.VM.Core.VM.NextOpDuration
+  nameWithType: VM.NextOpDuration
 - uid: Assembler.VM.Core.VM.NextOpOpcode
   name: NextOpOpcode()
   href: api/Assembler.VM.Core.VM.html#Assembler_VM_Core_VM_NextOpOpcode
@@ -1266,6 +1285,19 @@ references:
   isSpec: "True"
   fullName: Assembler.VM.Core.VM.NextOpTime
   nameWithType: VM.NextOpTime
+- uid: Assembler.VM.Core.VM.NextOpWorkArea
+  name: NextOpWorkArea()
+  href: api/Assembler.VM.Core.VM.html#Assembler_VM_Core_VM_NextOpWorkArea
+  commentId: M:Assembler.VM.Core.VM.NextOpWorkArea
+  fullName: Assembler.VM.Core.VM.NextOpWorkArea()
+  nameWithType: VM.NextOpWorkArea()
+- uid: Assembler.VM.Core.VM.NextOpWorkArea*
+  name: NextOpWorkArea
+  href: api/Assembler.VM.Core.VM.html#Assembler_VM_Core_VM_NextOpWorkArea_
+  commentId: Overload:Assembler.VM.Core.VM.NextOpWorkArea
+  isSpec: "True"
+  fullName: Assembler.VM.Core.VM.NextOpWorkArea
+  nameWithType: VM.NextOpWorkArea
 - uid: Assembler.VM.Core.VM.RefreshMachine
   name: RefreshMachine()
   href: api/Assembler.VM.Core.VM.html#Assembler_VM_Core_VM_RefreshMachine
@@ -1496,13 +1528,13 @@ references:
   fullName: Assembler.VM.Core.VM.SetRegister
   nameWithType: VM.SetRegister
 - uid: Assembler.VM.Core.VM.SetWarning(System.String)
-  name: SetWarning(string)
+  name: SetWarning(string?)
   href: api/Assembler.VM.Core.VM.html#Assembler_VM_Core_VM_SetWarning_System_String_
   commentId: M:Assembler.VM.Core.VM.SetWarning(System.String)
   name.vb: SetWarning(String)
-  fullName: Assembler.VM.Core.VM.SetWarning(string)
+  fullName: Assembler.VM.Core.VM.SetWarning(string?)
   fullName.vb: Assembler.VM.Core.VM.SetWarning(String)
-  nameWithType: VM.SetWarning(string)
+  nameWithType: VM.SetWarning(string?)
   nameWithType.vb: VM.SetWarning(String)
 - uid: Assembler.VM.Core.VM.SetWarning*
   name: SetWarning
@@ -1561,6 +1593,69 @@ references:
   commentId: F:Assembler.VM.Core.VM.slots
   fullName: Assembler.VM.Core.VM.slots
   nameWithType: VM.slots
+- uid: Assembler.VM.Core.WorkArea
+  name: WorkArea
+  href: api/Assembler.VM.Core.WorkArea.html
+  commentId: T:Assembler.VM.Core.WorkArea
+  fullName: Assembler.VM.Core.WorkArea
+  nameWithType: WorkArea
+- uid: Assembler.VM.Core.WorkArea.#ctor(Assembler.VM.Core.Storage,System.Boolean[0:,0:,0:])
+  name: WorkArea(Storage, bool[,,])
+  href: api/Assembler.VM.Core.WorkArea.html#Assembler_VM_Core_WorkArea__ctor_Assembler_VM_Core_Storage_System_Boolean_0__0__0___
+  commentId: M:Assembler.VM.Core.WorkArea.#ctor(Assembler.VM.Core.Storage,System.Boolean[0:,0:,0:])
+  name.vb: New(Storage, Boolean(,,))
+  fullName: Assembler.VM.Core.WorkArea.WorkArea(Assembler.VM.Core.Storage, bool[,,])
+  fullName.vb: Assembler.VM.Core.WorkArea.New(Assembler.VM.Core.Storage, Boolean(,,))
+  nameWithType: WorkArea.WorkArea(Storage, bool[,,])
+  nameWithType.vb: WorkArea.New(Storage, Boolean(,,))
+- uid: Assembler.VM.Core.WorkArea.#ctor*
+  name: WorkArea
+  href: api/Assembler.VM.Core.WorkArea.html#Assembler_VM_Core_WorkArea__ctor_
+  commentId: Overload:Assembler.VM.Core.WorkArea.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Assembler.VM.Core.WorkArea.WorkArea
+  fullName.vb: Assembler.VM.Core.WorkArea.New
+  nameWithType: WorkArea.WorkArea
+  nameWithType.vb: WorkArea.New
+- uid: Assembler.VM.Core.WorkArea.Drilled(Assembler.VM.Core.Storage,Assembler.VM.Core.VM)
+  name: Drilled(Storage, VM)
+  href: api/Assembler.VM.Core.WorkArea.html#Assembler_VM_Core_WorkArea_Drilled_Assembler_VM_Core_Storage_Assembler_VM_Core_VM_
+  commentId: M:Assembler.VM.Core.WorkArea.Drilled(Assembler.VM.Core.Storage,Assembler.VM.Core.VM)
+  fullName: Assembler.VM.Core.WorkArea.Drilled(Assembler.VM.Core.Storage, Assembler.VM.Core.VM)
+  nameWithType: WorkArea.Drilled(Storage, VM)
+- uid: Assembler.VM.Core.WorkArea.Drilled*
+  name: Drilled
+  href: api/Assembler.VM.Core.WorkArea.html#Assembler_VM_Core_WorkArea_Drilled_
+  commentId: Overload:Assembler.VM.Core.WorkArea.Drilled
+  isSpec: "True"
+  fullName: Assembler.VM.Core.WorkArea.Drilled
+  nameWithType: WorkArea.Drilled
+- uid: Assembler.VM.Core.WorkArea.Focused(Assembler.VM.Core.Storage,Assembler.VM.Core.VM)
+  name: Focused(Storage, VM)
+  href: api/Assembler.VM.Core.WorkArea.html#Assembler_VM_Core_WorkArea_Focused_Assembler_VM_Core_Storage_Assembler_VM_Core_VM_
+  commentId: M:Assembler.VM.Core.WorkArea.Focused(Assembler.VM.Core.Storage,Assembler.VM.Core.VM)
+  fullName: Assembler.VM.Core.WorkArea.Focused(Assembler.VM.Core.Storage, Assembler.VM.Core.VM)
+  nameWithType: WorkArea.Focused(Storage, VM)
+- uid: Assembler.VM.Core.WorkArea.Focused*
+  name: Focused
+  href: api/Assembler.VM.Core.WorkArea.html#Assembler_VM_Core_WorkArea_Focused_
+  commentId: Overload:Assembler.VM.Core.WorkArea.Focused
+  isSpec: "True"
+  fullName: Assembler.VM.Core.WorkArea.Focused
+  nameWithType: WorkArea.Focused
+- uid: Assembler.VM.Core.WorkArea.cells
+  name: cells
+  href: api/Assembler.VM.Core.WorkArea.html#Assembler_VM_Core_WorkArea_cells
+  commentId: F:Assembler.VM.Core.WorkArea.cells
+  fullName: Assembler.VM.Core.WorkArea.cells
+  nameWithType: WorkArea.cells
+- uid: Assembler.VM.Core.WorkArea.slot
+  name: slot
+  href: api/Assembler.VM.Core.WorkArea.html#Assembler_VM_Core_WorkArea_slot
+  commentId: F:Assembler.VM.Core.WorkArea.slot
+  fullName: Assembler.VM.Core.WorkArea.slot
+  nameWithType: WorkArea.slot
 - uid: Assembler.VM.Modules
   name: Assembler.VM.Modules
   href: api/Assembler.VM.Modules.html
@@ -1651,6 +1746,19 @@ references:
   isSpec: "True"
   fullName: Assembler.VM.Modules.IModule.NeededSlots
   nameWithType: IModule.NeededSlots
+- uid: Assembler.VM.Modules.IModule.OnReset(Assembler.VM.Modules.ResetType)
+  name: OnReset(ResetType)
+  href: api/Assembler.VM.Modules.IModule.html#Assembler_VM_Modules_IModule_OnReset_Assembler_VM_Modules_ResetType_
+  commentId: M:Assembler.VM.Modules.IModule.OnReset(Assembler.VM.Modules.ResetType)
+  fullName: Assembler.VM.Modules.IModule.OnReset(Assembler.VM.Modules.ResetType)
+  nameWithType: IModule.OnReset(ResetType)
+- uid: Assembler.VM.Modules.IModule.OnReset*
+  name: OnReset
+  href: api/Assembler.VM.Modules.IModule.html#Assembler_VM_Modules_IModule_OnReset_
+  commentId: Overload:Assembler.VM.Modules.IModule.OnReset
+  isSpec: "True"
+  fullName: Assembler.VM.Modules.IModule.OnReset
+  nameWithType: IModule.OnReset
 - uid: Assembler.VM.Modules.IModule.PreferredLabel
   name: PreferredLabel()
   href: api/Assembler.VM.Modules.IModule.html#Assembler_VM_Modules_IModule_PreferredLabel
@@ -1975,6 +2083,30 @@ references:
   commentId: F:Assembler.VM.Modules.OperationTimes.operationTimeMappings
   fullName: Assembler.VM.Modules.OperationTimes.operationTimeMappings
   nameWithType: OperationTimes.operationTimeMappings
+- uid: Assembler.VM.Modules.ResetType
+  name: ResetType
+  href: api/Assembler.VM.Modules.ResetType.html
+  commentId: T:Assembler.VM.Modules.ResetType
+  fullName: Assembler.VM.Modules.ResetType
+  nameWithType: ResetType
+- uid: Assembler.VM.Modules.ResetType.All
+  name: All
+  href: api/Assembler.VM.Modules.ResetType.html#Assembler_VM_Modules_ResetType_All
+  commentId: F:Assembler.VM.Modules.ResetType.All
+  fullName: Assembler.VM.Modules.ResetType.All
+  nameWithType: ResetType.All
+- uid: Assembler.VM.Modules.ResetType.Registers
+  name: Registers
+  href: api/Assembler.VM.Modules.ResetType.html#Assembler_VM_Modules_ResetType_Registers
+  commentId: F:Assembler.VM.Modules.ResetType.Registers
+  fullName: Assembler.VM.Modules.ResetType.Registers
+  nameWithType: ResetType.Registers
+- uid: Assembler.VM.Modules.ResetType.Slots
+  name: Slots
+  href: api/Assembler.VM.Modules.ResetType.html#Assembler_VM_Modules_ResetType_Slots
+  commentId: F:Assembler.VM.Modules.ResetType.Slots
+  fullName: Assembler.VM.Modules.ResetType.Slots
+  nameWithType: ResetType.Slots
 - uid: Audio
   name: Audio
   href: api/Audio.html
@@ -2092,6 +2224,19 @@ references:
   isSpec: "True"
   fullName: Buildings.Altar.DeserializeContents
   nameWithType: Altar.DeserializeContents
+- uid: Buildings.Altar.GetMaxHp
+  name: GetMaxHp()
+  href: api/Buildings.Altar.html#Buildings_Altar_GetMaxHp
+  commentId: M:Buildings.Altar.GetMaxHp
+  fullName: Buildings.Altar.GetMaxHp()
+  nameWithType: Altar.GetMaxHp()
+- uid: Buildings.Altar.GetMaxHp*
+  name: GetMaxHp
+  href: api/Buildings.Altar.html#Buildings_Altar_GetMaxHp_
+  commentId: Overload:Buildings.Altar.GetMaxHp
+  isSpec: "True"
+  fullName: Buildings.Altar.GetMaxHp
+  nameWithType: Altar.GetMaxHp
 - uid: Buildings.Altar.GetRandomContents(System.Collections.Generic.IReadOnlyList{Resources.Core.IResource})
   name: GetRandomContents(IReadOnlyList<IResource>)
   href: api/Buildings.Altar.html#Buildings_Altar_GetRandomContents_System_Collections_Generic_IReadOnlyList_Resources_Core_IResource__
@@ -4671,6 +4816,12 @@ references:
   fullName.vb: Buildings.Garnish.New
   nameWithType: Garnish.Garnish
   nameWithType.vb: Garnish.New
+- uid: Buildings.IWalkable
+  name: IWalkable
+  href: api/Buildings.IWalkable.html
+  commentId: T:Buildings.IWalkable
+  fullName: Buildings.IWalkable
+  nameWithType: IWalkable
 - uid: Buildings.Impl
   name: Buildings.Impl
   href: api/Buildings.Impl.html
@@ -5009,6 +5160,22 @@ references:
   isSpec: "True"
   fullName: Buildings.Impl.AssemblerController.GetWarning
   nameWithType: AssemblerController.GetWarning
+- uid: Buildings.Impl.AssemblerController.GetWorkedCells(System.String)
+  name: GetWorkedCells(string)
+  href: api/Buildings.Impl.AssemblerController.html#Buildings_Impl_AssemblerController_GetWorkedCells_System_String_
+  commentId: M:Buildings.Impl.AssemblerController.GetWorkedCells(System.String)
+  name.vb: GetWorkedCells(String)
+  fullName: Buildings.Impl.AssemblerController.GetWorkedCells(string)
+  fullName.vb: Buildings.Impl.AssemblerController.GetWorkedCells(String)
+  nameWithType: AssemblerController.GetWorkedCells(string)
+  nameWithType.vb: AssemblerController.GetWorkedCells(String)
+- uid: Buildings.Impl.AssemblerController.GetWorkedCells*
+  name: GetWorkedCells
+  href: api/Buildings.Impl.AssemblerController.html#Buildings_Impl_AssemblerController_GetWorkedCells_
+  commentId: Overload:Buildings.Impl.AssemblerController.GetWorkedCells
+  isSpec: "True"
+  fullName: Buildings.Impl.AssemblerController.GetWorkedCells
+  nameWithType: AssemblerController.GetWorkedCells
 - uid: Buildings.Impl.AssemblerController.Interact
   name: Interact()
   href: api/Buildings.Impl.AssemblerController.html#Buildings_Impl_AssemblerController_Interact
@@ -5334,6 +5501,12 @@ references:
   commentId: F:Buildings.Impl.AssemblerController.codeWorks
   fullName: Buildings.Impl.AssemblerController.codeWorks
   nameWithType: AssemblerController.codeWorks
+- uid: Buildings.Impl.AssemblerController.editorOpened
+  name: editorOpened
+  href: api/Buildings.Impl.AssemblerController.html#Buildings_Impl_AssemblerController_editorOpened
+  commentId: F:Buildings.Impl.AssemblerController.editorOpened
+  fullName: Buildings.Impl.AssemblerController.editorOpened
+  nameWithType: AssemblerController.editorOpened
 - uid: Buildings.Impl.BasicUplink
   name: BasicUplink
   href: api/Buildings.Impl.BasicUplink.html
@@ -8595,6 +8768,19 @@ references:
   isSpec: "True"
   fullName: Buildings.Impl.Modules.StackModule.InstructionSet
   nameWithType: StackModule.InstructionSet
+- uid: Buildings.Impl.Modules.StackModule.OnReset(Assembler.VM.Modules.ResetType)
+  name: OnReset(ResetType)
+  href: api/Buildings.Impl.Modules.StackModule.html#Buildings_Impl_Modules_StackModule_OnReset_Assembler_VM_Modules_ResetType_
+  commentId: M:Buildings.Impl.Modules.StackModule.OnReset(Assembler.VM.Modules.ResetType)
+  fullName: Buildings.Impl.Modules.StackModule.OnReset(Assembler.VM.Modules.ResetType)
+  nameWithType: StackModule.OnReset(ResetType)
+- uid: Buildings.Impl.Modules.StackModule.OnReset*
+  name: OnReset
+  href: api/Buildings.Impl.Modules.StackModule.html#Buildings_Impl_Modules_StackModule_OnReset_
+  commentId: Overload:Buildings.Impl.Modules.StackModule.OnReset
+  isSpec: "True"
+  fullName: Buildings.Impl.Modules.StackModule.OnReset
+  nameWithType: StackModule.OnReset
 - uid: Buildings.Impl.Modules.StackModule.ReceiveInventoryMethods(System.Action{Resources.Core.IResource},System.Func{Resources.Core.IResource,System.Single,System.Boolean},System.Func{Resources.Core.IResource,System.Single})
   name: ReceiveInventoryMethods(Action<IResource>, Func<IResource, float, bool>, Func<IResource, float>)
   href: api/Buildings.Impl.Modules.StackModule.html#Buildings_Impl_Modules_StackModule_ReceiveInventoryMethods_System_Action_Resources_Core_IResource__System_Func_Resources_Core_IResource_System_Single_System_Boolean__System_Func_Resources_Core_IResource_System_Single__
@@ -8865,6 +9051,183 @@ references:
   isSpec: "True"
   fullName: Buildings.Impl.Modules.TwoPointModule.Point2
   nameWithType: TwoPointModule.Point2
+- uid: Buildings.Impl.WorkbenchMachine
+  name: WorkbenchMachine
+  href: api/Buildings.Impl.WorkbenchMachine.html
+  commentId: T:Buildings.Impl.WorkbenchMachine
+  fullName: Buildings.Impl.WorkbenchMachine
+  nameWithType: WorkbenchMachine
+- uid: Buildings.Impl.WorkbenchMachine.#ctor
+  name: WorkbenchMachine()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine__ctor
+  commentId: M:Buildings.Impl.WorkbenchMachine.#ctor
+  name.vb: New()
+  fullName: Buildings.Impl.WorkbenchMachine.WorkbenchMachine()
+  fullName.vb: Buildings.Impl.WorkbenchMachine.New()
+  nameWithType: WorkbenchMachine.WorkbenchMachine()
+  nameWithType.vb: WorkbenchMachine.New()
+- uid: Buildings.Impl.WorkbenchMachine.#ctor*
+  name: WorkbenchMachine
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine__ctor_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Buildings.Impl.WorkbenchMachine.WorkbenchMachine
+  fullName.vb: Buildings.Impl.WorkbenchMachine.New
+  nameWithType: WorkbenchMachine.WorkbenchMachine
+  nameWithType.vb: WorkbenchMachine.New
+- uid: Buildings.Impl.WorkbenchMachine.AddSlot
+  name: AddSlot()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_AddSlot
+  commentId: M:Buildings.Impl.WorkbenchMachine.AddSlot
+  fullName: Buildings.Impl.WorkbenchMachine.AddSlot()
+  nameWithType: WorkbenchMachine.AddSlot()
+- uid: Buildings.Impl.WorkbenchMachine.AddSlot*
+  name: AddSlot
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_AddSlot_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.AddSlot
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.AddSlot
+  nameWithType: WorkbenchMachine.AddSlot
+- uid: Buildings.Impl.WorkbenchMachine.CanUndo
+  name: CanUndo()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_CanUndo
+  commentId: M:Buildings.Impl.WorkbenchMachine.CanUndo
+  fullName: Buildings.Impl.WorkbenchMachine.CanUndo()
+  nameWithType: WorkbenchMachine.CanUndo()
+- uid: Buildings.Impl.WorkbenchMachine.CanUndo*
+  name: CanUndo
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_CanUndo_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.CanUndo
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.CanUndo
+  nameWithType: WorkbenchMachine.CanUndo
+- uid: Buildings.Impl.WorkbenchMachine.ClearSlots
+  name: ClearSlots()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_ClearSlots
+  commentId: M:Buildings.Impl.WorkbenchMachine.ClearSlots
+  fullName: Buildings.Impl.WorkbenchMachine.ClearSlots()
+  nameWithType: WorkbenchMachine.ClearSlots()
+- uid: Buildings.Impl.WorkbenchMachine.ClearSlots*
+  name: ClearSlots
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_ClearSlots_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.ClearSlots
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.ClearSlots
+  nameWithType: WorkbenchMachine.ClearSlots
+- uid: Buildings.Impl.WorkbenchMachine.GetCategories
+  name: GetCategories()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_GetCategories
+  commentId: M:Buildings.Impl.WorkbenchMachine.GetCategories
+  fullName: Buildings.Impl.WorkbenchMachine.GetCategories()
+  nameWithType: WorkbenchMachine.GetCategories()
+- uid: Buildings.Impl.WorkbenchMachine.GetCategories*
+  name: GetCategories
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_GetCategories_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.GetCategories
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.GetCategories
+  nameWithType: WorkbenchMachine.GetCategories
+- uid: Buildings.Impl.WorkbenchMachine.GetOpcodes
+  name: GetOpcodes()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_GetOpcodes
+  commentId: M:Buildings.Impl.WorkbenchMachine.GetOpcodes
+  fullName: Buildings.Impl.WorkbenchMachine.GetOpcodes()
+  nameWithType: WorkbenchMachine.GetOpcodes()
+- uid: Buildings.Impl.WorkbenchMachine.GetOpcodes*
+  name: GetOpcodes
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_GetOpcodes_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.GetOpcodes
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.GetOpcodes
+  nameWithType: WorkbenchMachine.GetOpcodes
+- uid: Buildings.Impl.WorkbenchMachine.GetSlots
+  name: GetSlots()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_GetSlots
+  commentId: M:Buildings.Impl.WorkbenchMachine.GetSlots
+  fullName: Buildings.Impl.WorkbenchMachine.GetSlots()
+  nameWithType: WorkbenchMachine.GetSlots()
+- uid: Buildings.Impl.WorkbenchMachine.GetSlots*
+  name: GetSlots
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_GetSlots_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.GetSlots
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.GetSlots
+  nameWithType: WorkbenchMachine.GetSlots
+- uid: Buildings.Impl.WorkbenchMachine.Load(System.String)
+  name: Load(string)
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_Load_System_String_
+  commentId: M:Buildings.Impl.WorkbenchMachine.Load(System.String)
+  name.vb: Load(String)
+  fullName: Buildings.Impl.WorkbenchMachine.Load(string)
+  fullName.vb: Buildings.Impl.WorkbenchMachine.Load(String)
+  nameWithType: WorkbenchMachine.Load(string)
+  nameWithType.vb: WorkbenchMachine.Load(String)
+- uid: Buildings.Impl.WorkbenchMachine.Load*
+  name: Load
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_Load_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.Load
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.Load
+  nameWithType: WorkbenchMachine.Load
+- uid: Buildings.Impl.WorkbenchMachine.Run
+  name: Run()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_Run
+  commentId: M:Buildings.Impl.WorkbenchMachine.Run
+  fullName: Buildings.Impl.WorkbenchMachine.Run()
+  nameWithType: WorkbenchMachine.Run()
+- uid: Buildings.Impl.WorkbenchMachine.Run*
+  name: Run
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_Run_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.Run
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.Run
+  nameWithType: WorkbenchMachine.Run
+- uid: Buildings.Impl.WorkbenchMachine.SetBuildings(System.Collections.Generic.IReadOnlyCollection{System.String})
+  name: SetBuildings(IReadOnlyCollection<string>)
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_SetBuildings_System_Collections_Generic_IReadOnlyCollection_System_String__
+  commentId: M:Buildings.Impl.WorkbenchMachine.SetBuildings(System.Collections.Generic.IReadOnlyCollection{System.String})
+  name.vb: SetBuildings(IReadOnlyCollection(Of String))
+  fullName: Buildings.Impl.WorkbenchMachine.SetBuildings(System.Collections.Generic.IReadOnlyCollection<string>)
+  fullName.vb: Buildings.Impl.WorkbenchMachine.SetBuildings(System.Collections.Generic.IReadOnlyCollection(Of String))
+  nameWithType: WorkbenchMachine.SetBuildings(IReadOnlyCollection<string>)
+  nameWithType.vb: WorkbenchMachine.SetBuildings(IReadOnlyCollection(Of String))
+- uid: Buildings.Impl.WorkbenchMachine.SetBuildings*
+  name: SetBuildings
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_SetBuildings_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.SetBuildings
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.SetBuildings
+  nameWithType: WorkbenchMachine.SetBuildings
+- uid: Buildings.Impl.WorkbenchMachine.Spawn(Resources.Core.IResource,System.String)
+  name: Spawn(IResource, string)
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_Spawn_Resources_Core_IResource_System_String_
+  commentId: M:Buildings.Impl.WorkbenchMachine.Spawn(Resources.Core.IResource,System.String)
+  name.vb: Spawn(IResource, String)
+  fullName: Buildings.Impl.WorkbenchMachine.Spawn(Resources.Core.IResource, string)
+  fullName.vb: Buildings.Impl.WorkbenchMachine.Spawn(Resources.Core.IResource, String)
+  nameWithType: WorkbenchMachine.Spawn(IResource, string)
+  nameWithType.vb: WorkbenchMachine.Spawn(IResource, String)
+- uid: Buildings.Impl.WorkbenchMachine.Spawn*
+  name: Spawn
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_Spawn_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.Spawn
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.Spawn
+  nameWithType: WorkbenchMachine.Spawn
+- uid: Buildings.Impl.WorkbenchMachine.Undo
+  name: Undo()
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_Undo
+  commentId: M:Buildings.Impl.WorkbenchMachine.Undo
+  fullName: Buildings.Impl.WorkbenchMachine.Undo()
+  nameWithType: WorkbenchMachine.Undo()
+- uid: Buildings.Impl.WorkbenchMachine.Undo*
+  name: Undo
+  href: api/Buildings.Impl.WorkbenchMachine.html#Buildings_Impl_WorkbenchMachine_Undo_
+  commentId: Overload:Buildings.Impl.WorkbenchMachine.Undo
+  isSpec: "True"
+  fullName: Buildings.Impl.WorkbenchMachine.Undo
+  nameWithType: WorkbenchMachine.Undo
 - uid: Buildings.ItemSigils
   name: ItemSigils
   href: api/Buildings.ItemSigils.html
@@ -9854,6 +10217,19 @@ references:
   isSpec: "True"
   fullName: Buildings.Splitter.NeighborChanged
   nameWithType: Splitter.NeighborChanged
+- uid: Buildings.Splitter.Remove
+  name: Remove()
+  href: api/Buildings.Splitter.html#Buildings_Splitter_Remove
+  commentId: M:Buildings.Splitter.Remove
+  fullName: Buildings.Splitter.Remove()
+  nameWithType: Splitter.Remove()
+- uid: Buildings.Splitter.Remove*
+  name: Remove
+  href: api/Buildings.Splitter.html#Buildings_Splitter_Remove_
+  commentId: Overload:Buildings.Splitter.Remove
+  isSpec: "True"
+  fullName: Buildings.Splitter.Remove
+  nameWithType: Splitter.Remove
 - uid: Buildings.Splitter.Serialize
   name: Serialize()
   href: api/Buildings.Splitter.html#Buildings_Splitter_Serialize
@@ -10101,6 +10477,19 @@ references:
   fullName.vb: Buildings.Tree.New
   nameWithType: Tree.Tree
   nameWithType.vb: Tree.New
+- uid: Buildings.Tree.GetMaxHp
+  name: GetMaxHp()
+  href: api/Buildings.Tree.html#Buildings_Tree_GetMaxHp
+  commentId: M:Buildings.Tree.GetMaxHp
+  fullName: Buildings.Tree.GetMaxHp()
+  nameWithType: Tree.GetMaxHp()
+- uid: Buildings.Tree.GetMaxHp*
+  name: GetMaxHp
+  href: api/Buildings.Tree.html#Buildings_Tree_GetMaxHp_
+  commentId: Overload:Buildings.Tree.GetMaxHp
+  isSpec: "True"
+  fullName: Buildings.Tree.GetMaxHp
+  nameWithType: Tree.GetMaxHp
 - uid: Buildings.UtilityAltar
   name: UtilityAltar
   href: api/Buildings.UtilityAltar.html
@@ -13077,12 +13466,6 @@ references:
   isSpec: "True"
   fullName: Grid.Placing.Placeable.AfterDeserialize
   nameWithType: Placeable.AfterDeserialize
-- uid: Grid.Placing.Placeable.DEFAULT_HEALTH
-  name: DEFAULT_HEALTH
-  href: api/Grid.Placing.Placeable.html#Grid_Placing_Placeable_DEFAULT_HEALTH
-  commentId: F:Grid.Placing.Placeable.DEFAULT_HEALTH
-  fullName: Grid.Placing.Placeable.DEFAULT_HEALTH
-  nameWithType: Placeable.DEFAULT_HEALTH
 - uid: Grid.Placing.Placeable.Deserialize(Grid.Placing.IPlaceable,Newtonsoft.Json.Linq.JToken)
   name: Deserialize(IPlaceable, JToken)
   href: api/Grid.Placing.Placeable.html#Grid_Placing_Placeable_Deserialize_Grid_Placing_IPlaceable_Newtonsoft_Json_Linq_JToken_
@@ -13529,12 +13912,6 @@ references:
   commentId: F:Grid.Placing.Placeable.id
   fullName: Grid.Placing.Placeable.id
   nameWithType: Placeable.id
-- uid: Grid.Placing.Placeable.maxHealth
-  name: maxHealth
-  href: api/Grid.Placing.Placeable.html#Grid_Placing_Placeable_maxHealth
-  commentId: F:Grid.Placing.Placeable.maxHealth
-  fullName: Grid.Placing.Placeable.maxHealth
-  nameWithType: Placeable.maxHealth
 - uid: Grid.Placing.Placeable.pollutionGeneratedTotal
   name: pollutionGeneratedTotal
   href: api/Grid.Placing.Placeable.html#Grid_Placing_Placeable_pollutionGeneratedTotal
@@ -15340,6 +15717,12 @@ references:
   commentId: F:Registries.Core.ItemType.CondensedGlass_0
   fullName: Registries.Core.ItemType.CondensedGlass_0
   nameWithType: ItemType.CondensedGlass_0
+- uid: Registries.Core.ItemType.CondensedMana_0
+  name: CondensedMana_0
+  href: api/Registries.Core.ItemType.html#Registries_Core_ItemType_CondensedMana_0
+  commentId: F:Registries.Core.ItemType.CondensedMana_0
+  fullName: Registries.Core.ItemType.CondensedMana_0
+  nameWithType: ItemType.CondensedMana_0
 - uid: Registries.Core.ItemType.Crystal
   name: Crystal
   href: api/Registries.Core.ItemType.html#Registries_Core_ItemType_Crystal
@@ -15418,6 +15801,12 @@ references:
   commentId: F:Registries.Core.ItemType.Grass
   fullName: Registries.Core.ItemType.Grass
   nameWithType: ItemType.Grass
+- uid: Registries.Core.ItemType.ImpureCrystal_0
+  name: ImpureCrystal_0
+  href: api/Registries.Core.ItemType.html#Registries_Core_ItemType_ImpureCrystal_0
+  commentId: F:Registries.Core.ItemType.ImpureCrystal_0
+  fullName: Registries.Core.ItemType.ImpureCrystal_0
+  nameWithType: ItemType.ImpureCrystal_0
 - uid: Registries.Core.ItemType.Iron
   name: Iron
   href: api/Registries.Core.ItemType.html#Registries_Core_ItemType_Iron

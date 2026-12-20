@@ -136,8 +136,8 @@
 
   <a id="Assembler_VM_Core_Operation__ctor_" data-uid="Assembler.VM.Core.Operation.#ctor*" data-overload></a>
 
-  <h3 id="Assembler_VM_Core_Operation__ctor_System_String_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__" data-uid="Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM})">
-    <span dir="auto">Operation(string, int, Arguments, VM, Action&lt;Arguments, VM&gt;)</span>
+  <h3 id="Assembler_VM_Core_Operation__ctor_System_String_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__System_Func_Assembler_VM_Core_Operation_Arguments_System_Nullable_Assembler_VM_Core_WorkArea___" data-uid="Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM},System.Func{Assembler.VM.Core.Operation.Arguments,System.Nullable{Assembler.VM.Core.WorkArea}})">
+    <span dir="auto">Operation(string, int, Arguments, VM, Action&lt;Arguments, VM&gt;, Func&lt;Arguments, WorkArea?&gt;?)</span>
   
   </h3>
 
@@ -145,7 +145,7 @@
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public Operation(string opcode, int executionTime, Operation.Arguments arguments, VM vm, Action&lt;Operation.Arguments, VM&gt; onExecution)</code></pre>
+    <pre><code class="lang-csharp hljs">public Operation(string opcode, int executionTime, Operation.Arguments arguments, VM vm, Action&lt;Operation.Arguments, VM&gt; onExecution, Func&lt;Operation.Arguments, WorkArea?&gt;? findWorkArea = null)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -159,6 +159,8 @@
     <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
     <dd></dd>
     <dt><code>onExecution</code> <span class="xref">Action</span>&lt;<a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a>, <a class="xref" href="Assembler.VM.Core.VM.html">VM</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>findWorkArea</code> <span class="xref">Func</span>&lt;<a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a>, <a class="xref" href="Assembler.VM.Core.WorkArea.html">WorkArea</a>?&gt;</dt>
     <dd></dd>
   </dl>
 
@@ -175,8 +177,8 @@
 
   <a id="Assembler_VM_Core_Operation__ctor_" data-uid="Assembler.VM.Core.Operation.#ctor*" data-overload></a>
 
-  <h3 id="Assembler_VM_Core_Operation__ctor_System_String_System_Int32_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__" data-uid="Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM})">
-    <span dir="auto">Operation(string, int, int, Arguments, VM, Action&lt;Arguments, VM&gt;)</span>
+  <h3 id="Assembler_VM_Core_Operation__ctor_System_String_System_Int32_System_Int32_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM_System_Action_Assembler_VM_Core_Operation_Arguments_Assembler_VM_Core_VM__System_Func_Assembler_VM_Core_Operation_Arguments_System_Nullable_Assembler_VM_Core_WorkArea___" data-uid="Assembler.VM.Core.Operation.#ctor(System.String,System.Int32,System.Int32,Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM,System.Action{Assembler.VM.Core.Operation.Arguments,Assembler.VM.Core.VM},System.Func{Assembler.VM.Core.Operation.Arguments,System.Nullable{Assembler.VM.Core.WorkArea}})">
+    <span dir="auto">Operation(string, int, int, Arguments, VM, Action&lt;Arguments, VM&gt;, Func&lt;Arguments, WorkArea?&gt;?)</span>
   
   </h3>
 
@@ -184,7 +186,7 @@
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public Operation(string opcode, int executionTime, int powerUsage, Operation.Arguments arguments, VM vm, Action&lt;Operation.Arguments, VM&gt; onExecution)</code></pre>
+    <pre><code class="lang-csharp hljs">public Operation(string opcode, int executionTime, int powerUsage, Operation.Arguments arguments, VM vm, Action&lt;Operation.Arguments, VM&gt; onExecution, Func&lt;Operation.Arguments, WorkArea?&gt;? findWorkArea = null)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -200,6 +202,8 @@
     <dt><code>vm</code> <a class="xref" href="Assembler.VM.Core.VM.html">VM</a></dt>
     <dd></dd>
     <dt><code>onExecution</code> <span class="xref">Action</span>&lt;<a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a>, <a class="xref" href="Assembler.VM.Core.VM.html">VM</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>findWorkArea</code> <span class="xref">Func</span>&lt;<a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a>, <a class="xref" href="Assembler.VM.Core.WorkArea.html">WorkArea</a>?&gt;</dt>
     <dd></dd>
   </dl>
 
@@ -297,6 +301,37 @@
   <h4 class="section">Field Value</h4>
   <dl class="parameters">
     <dt><span class="xref">int</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="Assembler_VM_Core_Operation_findWorkArea" data-uid="Assembler.VM.Core.Operation.findWorkArea">
+    <span dir="auto">findWorkArea</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Finds the area the operation works on, if it is one which works on an area.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Func&lt;Operation.Arguments, WorkArea?&gt;? findWorkArea</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Func</span>&lt;<a class="xref" href="Assembler.VM.Core.Operation.html">Operation</a>.<a class="xref" href="Assembler.VM.Core.Operation.Arguments.html">Arguments</a>, <a class="xref" href="Assembler.VM.Core.WorkArea.html">WorkArea</a>?&gt;</dt>
     <dd></dd>
   </dl>
 
